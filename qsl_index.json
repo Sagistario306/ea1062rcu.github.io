@@ -8537,11 +8537,11 @@
  },
  {
   "indicativo": "OA4EIE",
-  "codigo": "2G9DK2",
-  "mes": "2026-10",
-  "fecha": "2026-10-09 18:44:47",
-  "pais": "Peru",
-  "archivo": "qsl/QSL_OA4EIE_2026-10.webp"
+  "codigo": "A8723K",
+  "mes": "2026-11",
+  "fecha": "2026-11-28 22:52:41",
+  "pais": "Perú",
+  "archivo": "qsl/QSL_OA4EIE_2026-11.webp"
  },
  {
   "indicativo": "EA3HRE",
@@ -48030,6 +48030,14 @@
   "fecha": "2026-10-23 05:18:34",
   "pais": "Cuba",
   "archivo": "qsl/QSL_CO5WE_2026-10.webp"
+ },
+ {
+  "indicativo": "OA4EIE",
+  "codigo": "2G9DK2",
+  "mes": "2026-10",
+  "fecha": "2026-10-09 18:44:47",
+  "pais": "Peru",
+  "archivo": "qsl/QSL_OA4EIE_2026-10.webp"
  },
  {
   "indicativo": "EA3IGD",
