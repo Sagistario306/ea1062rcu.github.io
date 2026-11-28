@@ -22633,11 +22633,11 @@
  },
  {
   "indicativo": "PU2PPP",
-  "codigo": "FHBGW6",
-  "mes": "2026-10",
-  "fecha": "2026-10-30 00:05:14",
+  "codigo": "FZEHDD",
+  "mes": "2026-11",
+  "fecha": "2026-11-28 18:12:26",
   "pais": "Brasil",
-  "archivo": "qsl/QSL_PU2PPP_2026-10.webp"
+  "archivo": "qsl/QSL_PU2PPP_2026-11.webp"
  },
  {
   "indicativo": "IU8VYH",
@@ -51198,6 +51198,14 @@
   "fecha": "2026-10-30 00:03:50",
   "pais": "China",
   "archivo": "qsl/QSL_BX8AAN_2026-10.webp"
+ },
+ {
+  "indicativo": "PU2PPP",
+  "codigo": "FHBGW6",
+  "mes": "2026-10",
+  "fecha": "2026-10-30 00:05:14",
+  "pais": "Brasil",
+  "archivo": "qsl/QSL_PU2PPP_2026-10.webp"
  },
  {
   "indicativo": "IU8VYH",
