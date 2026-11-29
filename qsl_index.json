@@ -46576,6 +46576,22 @@
   "archivo": "qsl/QSL_K2ATV_2026-11.webp"
  },
  {
+  "indicativo": "SP3IRA",
+  "codigo": "U96ZMQ",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:00:57",
+  "pais": "Polonia",
+  "archivo": "qsl/QSL_SP3IRA_2026-11.webp"
+ },
+ {
+  "indicativo": "BD3RIR",
+  "codigo": "JRSKG6",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:02:26",
+  "pais": "China",
+  "archivo": "qsl/QSL_BD3RIR_2026-11.webp"
+ },
+ {
   "indicativo": "9W2BWS",
   "codigo": "CYGH9Y",
   "mes": "2026-10",
