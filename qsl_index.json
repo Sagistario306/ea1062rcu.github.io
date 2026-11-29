@@ -11273,11 +11273,11 @@
  },
  {
   "indicativo": "HK4DAP",
-  "codigo": "W9RMJC",
-  "mes": "2026-10",
-  "fecha": "2026-10-09 11:35:03",
+  "codigo": "BM4EYW",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 22:31:53",
   "pais": "Colombia",
-  "archivo": "qsl/QSL_HK4DAP_2026-10.webp"
+  "archivo": "qsl/QSL_HK4DAP_2026-11.webp"
  },
  {
   "indicativo": "LW9ETR",
@@ -49630,6 +49630,14 @@
   "fecha": "2026-10-28 05:36:33",
   "pais": "Malasia Occidental",
   "archivo": "qsl/QSL_9M2PJA_2026-10.webp"
+ },
+ {
+  "indicativo": "HK4DAP",
+  "codigo": "W9RMJC",
+  "mes": "2026-10",
+  "fecha": "2026-10-09 11:35:03",
+  "pais": "Colombia",
+  "archivo": "qsl/QSL_HK4DAP_2026-10.webp"
  },
  {
   "indicativo": "HJ6AFK",
