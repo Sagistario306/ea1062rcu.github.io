@@ -14225,11 +14225,11 @@
  },
  {
   "indicativo": "VA7CQ",
-  "codigo": "NA7U4Z",
-  "mes": "2026-10",
-  "fecha": "2026-10-10 00:01:15",
-  "pais": "Canada",
-  "archivo": "qsl/QSL_VA7CQ_2026-10.webp"
+  "codigo": "UGZVWN",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:47:12",
+  "pais": "Canadá",
+  "archivo": "qsl/QSL_VA7CQ_2026-11.webp"
  },
  {
   "indicativo": "VA7CZ",
@@ -50054,6 +50054,14 @@
   "fecha": "2026-10-09 16:16:30",
   "pais": "Noruega",
   "archivo": "qsl/QSL_LA9ULA_2026-10.webp"
+ },
+ {
+  "indicativo": "VA7CQ",
+  "codigo": "NA7U4Z",
+  "mes": "2026-10",
+  "fecha": "2026-10-10 00:01:15",
+  "pais": "Canada",
+  "archivo": "qsl/QSL_VA7CQ_2026-10.webp"
  },
  {
   "indicativo": "SP1JT",
