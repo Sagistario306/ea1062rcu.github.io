@@ -24041,11 +24041,11 @@
  },
  {
   "indicativo": "F4FEY",
-  "codigo": "CG8RVU",
-  "mes": "2026-10",
-  "fecha": "2026-10-31 00:40:42",
+  "codigo": "7MQ25B",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:13:04",
   "pais": "Francia",
-  "archivo": "qsl/QSL_F4FEY_2026-10.webp"
+  "archivo": "qsl/QSL_F4FEY_2026-11.webp"
  },
  {
   "indicativo": "SV7LYK",
@@ -51790,6 +51790,14 @@
   "fecha": "2026-10-31 00:28:24",
   "pais": "Canada",
   "archivo": "qsl/QSL_VA3UG_2026-10.webp"
+ },
+ {
+  "indicativo": "F4FEY",
+  "codigo": "CG8RVU",
+  "mes": "2026-10",
+  "fecha": "2026-10-31 00:40:42",
+  "pais": "Francia",
+  "archivo": "qsl/QSL_F4FEY_2026-10.webp"
  },
  {
   "indicativo": "SV7LYK",
