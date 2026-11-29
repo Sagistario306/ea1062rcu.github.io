@@ -46984,6 +46984,30 @@
   "archivo": "qsl/QSL_M7HBY_2026-11.webp"
  },
  {
+  "indicativo": "DG4EU",
+  "codigo": "DM637W",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 09:35:31",
+  "pais": "Alemania",
+  "archivo": "qsl/QSL_DG4EU_2026-11.webp"
+ },
+ {
+  "indicativo": "HB9FGF",
+  "codigo": "RM4QS8",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 09:36:05",
+  "pais": "Suiza",
+  "archivo": "qsl/QSL_HB9FGF_2026-11.webp"
+ },
+ {
+  "indicativo": "F5OZG",
+  "codigo": "SW4Q9E",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 09:36:43",
+  "pais": "Francia",
+  "archivo": "qsl/QSL_F5OZG_2026-11.webp"
+ },
+ {
   "indicativo": "9W2BWS",
   "codigo": "CYGH9Y",
   "mes": "2026-10",
