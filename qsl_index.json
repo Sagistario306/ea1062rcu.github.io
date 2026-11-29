@@ -46624,6 +46624,30 @@
   "archivo": "qsl/QSL_CT2GXE_2026-11.webp"
  },
  {
+  "indicativo": "PU2KON",
+  "codigo": "ABEB5X",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:13:32",
+  "pais": "Brasil",
+  "archivo": "qsl/QSL_PU2KON_2026-11.webp"
+ },
+ {
+  "indicativo": "SM7TOV",
+  "codigo": "3C85X4",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:14:20",
+  "pais": "Suecia",
+  "archivo": "qsl/QSL_SM7TOV_2026-11.webp"
+ },
+ {
+  "indicativo": "Z36I",
+  "codigo": "P57JRX",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:14:24",
+  "pais": "Macedonia del Norte",
+  "archivo": "qsl/QSL_Z36I_2026-11.webp"
+ },
+ {
   "indicativo": "9W2BWS",
   "codigo": "CYGH9Y",
   "mes": "2026-10",
