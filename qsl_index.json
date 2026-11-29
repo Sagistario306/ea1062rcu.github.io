@@ -47045,7 +47045,15 @@
   "mes": "2026-11",
   "fecha": "2026-11-29 15:06:50",
   "pais": "Tailandia",
-  "archivo": "qsl/QSL_HS3OAR_2026-11.webp"
+  "archivo": "qsl/QSL_HS3OAR_2026-11.png"
+ },
+ {
+  "indicativo": "HP1JOM",
+  "codigo": "2EVU5B",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 17:59:37",
+  "pais": "Panamá",
+  "archivo": "qsl/QSL_HP1JOM_2026-11.webp"
  },
  {
   "indicativo": "9W2BWS",
