@@ -46848,6 +46848,14 @@
   "archivo": "qsl/QSL_SV7SMR_2026-11.webp"
  },
  {
+  "indicativo": "DN9BR",
+  "codigo": "DBHX2M",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 07:07:45",
+  "pais": "Alemania",
+  "archivo": "qsl/QSL_DN9BR_2026-11.webp"
+ },
+ {
   "indicativo": "9W2BWS",
   "codigo": "CYGH9Y",
   "mes": "2026-10",
