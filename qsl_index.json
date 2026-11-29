@@ -46928,6 +46928,22 @@
   "archivo": "qsl/QSL_CT1OY_2026-11.webp"
  },
  {
+  "indicativo": "OG3E",
+  "codigo": "GTNMEF",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 08:07:25",
+  "pais": "Finlandia",
+  "archivo": "qsl/QSL_OG3E_2026-11.webp"
+ },
+ {
+  "indicativo": "SP3PZL",
+  "codigo": "TSPH7Y",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 08:07:53",
+  "pais": "Polonia",
+  "archivo": "qsl/QSL_SP3PZL_2026-11.webp"
+ },
+ {
   "indicativo": "9W2BWS",
   "codigo": "CYGH9Y",
   "mes": "2026-10",
