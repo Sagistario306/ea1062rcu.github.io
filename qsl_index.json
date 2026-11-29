@@ -46664,6 +46664,22 @@
   "archivo": "qsl/QSL_BG8IOI_2026-11.webp"
  },
  {
+  "indicativo": "LA3YP",
+  "codigo": "J45ACC",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:26:43",
+  "pais": "Noruega",
+  "archivo": "qsl/QSL_LA3YP_2026-11.webp"
+ },
+ {
+  "indicativo": "BH5HVM",
+  "codigo": "PM5KUT",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 00:27:29",
+  "pais": "China",
+  "archivo": "qsl/QSL_BH5HVM_2026-11.webp"
+ },
+ {
   "indicativo": "9W2BWS",
   "codigo": "CYGH9Y",
   "mes": "2026-10",
