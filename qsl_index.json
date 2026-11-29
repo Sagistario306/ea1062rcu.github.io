@@ -46736,6 +46736,22 @@
   "archivo": "qsl/QSL_IT9KCH_2026-11.webp"
  },
  {
+  "indicativo": "TI8RFC",
+  "codigo": "Z9EDSJ",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 01:17:08",
+  "pais": "Costa Rica",
+  "archivo": "qsl/QSL_TI8RFC_2026-11.webp"
+ },
+ {
+  "indicativo": "HS8LVC",
+  "codigo": "K74XAQ",
+  "mes": "2026-11",
+  "fecha": "2026-11-29 01:17:43",
+  "pais": "Tailandia",
+  "archivo": "qsl/QSL_HS8LVC_2026-11.webp"
+ },
+ {
   "indicativo": "9W2BWS",
   "codigo": "CYGH9Y",
   "mes": "2026-10",
