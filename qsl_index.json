@@ -47080,6 +47080,30 @@
   "archivo": "qsl/QSL_VE3YHW_2026-11.webp"
  },
  {
+  "indicativo": "KJ5SLD",
+  "codigo": "A468E7",
+  "mes": "2026-11",
+  "fecha": "2026-11-30 00:00:18",
+  "pais": "Estados Unidos",
+  "archivo": "qsl/QSL_KJ5SLD_2026-11.webp"
+ },
+ {
+  "indicativo": "AE0SQ",
+  "codigo": "WHY75U",
+  "mes": "2026-11",
+  "fecha": "2026-11-30 00:00:20",
+  "pais": "Estados Unidos",
+  "archivo": "qsl/QSL_AE0SQ_2026-11.webp"
+ },
+ {
+  "indicativo": "BH1OQA",
+  "codigo": "WQHZ7W",
+  "mes": "2026-11",
+  "fecha": "2026-11-30 00:00:34",
+  "pais": "China",
+  "archivo": "qsl/QSL_BH1OQA_2026-11.webp"
+ },
+ {
   "indicativo": "9W2BWS",
   "codigo": "CYGH9Y",
   "mes": "2026-10",
