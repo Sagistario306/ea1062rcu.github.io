@@ -34526,5 +34526,21 @@
   "fecha": "2026-12-05 03:31:41",
   "pais": "Filipinas",
   "archivo": "qsl/QSL_DW9ZT_2026-12_EV.webp"
+ },
+ {
+  "indicativo": "VR2UGC",
+  "codigo": "QX9WAX",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 06:54:26",
+  "pais": "Hong Kong",
+  "archivo": "qsl/QSL_VR2UGC_2026-12.webp"
+ },
+ {
+  "indicativo": "VR2UGC",
+  "codigo": "VK7UX4",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 06:54:27",
+  "pais": "Hong Kong",
+  "archivo": "qsl/QSL_VR2UGC_2026-12_EV.webp"
  }
 ]
