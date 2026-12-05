@@ -4329,19 +4329,19 @@
  },
  {
   "indicativo": "ZL4VM",
-  "codigo": "CR6KXE",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:57:59",
+  "codigo": "FPXMT7",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:55:45",
   "pais": "Nueva Zelanda",
-  "archivo": "qsl/QSL_ZL4VM_2026-11.webp"
+  "archivo": "qsl/QSL_ZL4VM_2026-12.webp"
  },
  {
   "indicativo": "ZL4VM",
-  "codigo": "BATVG8",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:58:04",
+  "codigo": "RP75JP",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:55:47",
   "pais": "Nueva Zelanda",
-  "archivo": "qsl/QSL_ZL4VM_2026-11_EV.webp"
+  "archivo": "qsl/QSL_ZL4VM_2026-12_EV.webp"
  },
  {
   "indicativo": "CT2ENW",
@@ -6929,19 +6929,19 @@
  },
  {
   "indicativo": "KG4ZIE",
-  "codigo": "NV863G",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:54:10",
+  "codigo": "PSBV8H",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:56:54",
   "pais": "Guantánamo Bay",
-  "archivo": "qsl/QSL_KG4ZIE_2026-11.webp"
+  "archivo": "qsl/QSL_KG4ZIE_2026-12.webp"
  },
  {
   "indicativo": "KG4ZIE",
-  "codigo": "YDUWRF",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:54:14",
+  "codigo": "TSKJHP",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:56:56",
   "pais": "Guantánamo Bay",
-  "archivo": "qsl/QSL_KG4ZIE_2026-11_EV.webp"
+  "archivo": "qsl/QSL_KG4ZIE_2026-12_EV.webp"
  },
  {
   "indicativo": "PY7UK",
@@ -15097,19 +15097,19 @@
  },
  {
   "indicativo": "9W8LIF",
-  "codigo": "AAWBDY",
-  "mes": "2026-11",
-  "fecha": "2026-11-05 00:26:36",
+  "codigo": "8NRN92",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:56:38",
   "pais": "Malasia",
-  "archivo": "qsl/QSL_9W8LIF_2026-11.webp"
+  "archivo": "qsl/QSL_9W8LIF_2026-12.webp"
  },
  {
   "indicativo": "9W8LIF",
-  "codigo": "627747",
-  "mes": "2026-11",
-  "fecha": "2026-11-05 00:26:43",
+  "codigo": "7UA5RN",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:56:40",
   "pais": "Malasia",
-  "archivo": "qsl/QSL_9W8LIF_2026-11_EV.webp"
+  "archivo": "qsl/QSL_9W8LIF_2026-12_EV.webp"
  },
  {
   "indicativo": "IZ2FOW",
@@ -34398,5 +34398,21 @@
   "fecha": "2026-12-05 00:53:34",
   "pais": "Aruba",
   "archivo": "qsl/QSL_P43MD_2026-12_EV.webp"
+ },
+ {
+  "indicativo": "DU3JF",
+  "codigo": "VS47HE",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:56:30",
+  "pais": "Filipinas",
+  "archivo": "qsl/QSL_DU3JF_2026-12.webp"
+ },
+ {
+  "indicativo": "DU3JF",
+  "codigo": "FS3KRA",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:56:31",
+  "pais": "Filipinas",
+  "archivo": "qsl/QSL_DU3JF_2026-12_EV.webp"
  }
 ]
