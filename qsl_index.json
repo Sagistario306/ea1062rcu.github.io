@@ -1049,11 +1049,19 @@
  },
  {
   "indicativo": "9W2YIE",
-  "codigo": "KWVS3A",
-  "mes": "2026-11",
-  "fecha": "2026-11-22 12:35:57",
+  "codigo": "JSRTNZ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:02:20",
   "pais": "Malasia",
-  "archivo": "qsl/QSL_9W2YIE_2026-11.webp"
+  "archivo": "qsl/QSL_9W2YIE_2026-12.webp"
+ },
+ {
+  "indicativo": "9W2YIE",
+  "codigo": "4S8A4A",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:02:21",
+  "pais": "Malasia",
+  "archivo": "qsl/QSL_9W2YIE_2026-12_EV.webp"
  },
  {
   "indicativo": "EC5M",
@@ -21497,11 +21505,19 @@
  },
  {
   "indicativo": "9W2XDG",
-  "codigo": "X9GE35",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:38:03",
+  "codigo": "XJZBYW",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:03:23",
   "pais": "Malasia",
-  "archivo": "qsl/QSL_9W2XDG_2026-11.webp"
+  "archivo": "qsl/QSL_9W2XDG_2026-12.webp"
+ },
+ {
+  "indicativo": "9W2XDG",
+  "codigo": "EKP9ZK",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:03:24",
+  "pais": "Malasia",
+  "archivo": "qsl/QSL_9W2XDG_2026-12_EV.webp"
  },
  {
   "indicativo": "LU3DHR",
@@ -24265,11 +24281,19 @@
  },
  {
   "indicativo": "9A1FAB",
-  "codigo": "GCFUPR",
-  "mes": "2026-11",
-  "fecha": "2026-11-17 05:27:47",
+  "codigo": "N3E5AN",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:01:43",
   "pais": "Croacia",
-  "archivo": "qsl/QSL_9A1FAB_2026-11.webp"
+  "archivo": "qsl/QSL_9A1FAB_2026-12.webp"
+ },
+ {
+  "indicativo": "9A1FAB",
+  "codigo": "SPCQSU",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:01:44",
+  "pais": "Croacia",
+  "archivo": "qsl/QSL_9A1FAB_2026-12_EV.webp"
  },
  {
   "indicativo": "DA6DS",
