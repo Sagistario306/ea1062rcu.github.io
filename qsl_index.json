@@ -297,11 +297,19 @@
  },
  {
   "indicativo": "EC4A",
-  "codigo": "XE83SV",
-  "mes": "2026-11",
-  "fecha": "2026-11-14 01:50:46",
+  "codigo": "C9RXWY",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:28",
   "pais": "España",
-  "archivo": "qsl/QSL_EC4A_2026-11.webp"
+  "archivo": "qsl/QSL_EC4A_2026-12.webp"
+ },
+ {
+  "indicativo": "EC4A",
+  "codigo": "NF4KVC",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:28",
+  "pais": "España",
+  "archivo": "qsl/QSL_EC4A_2026-12_EV.webp"
  },
  {
   "indicativo": "HP1MRA",
@@ -345,11 +353,19 @@
  },
  {
   "indicativo": "LU3DVN",
-  "codigo": "PQ596U",
-  "mes": "2026-11",
-  "fecha": "2026-11-14 00:53:51",
+  "codigo": "3KHG3F",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:19",
   "pais": "Argentina",
-  "archivo": "qsl/QSL_LU3DVN_2026-11.webp"
+  "archivo": "qsl/QSL_LU3DVN_2026-12.webp"
+ },
+ {
+  "indicativo": "LU3DVN",
+  "codigo": "Y42URS",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:28",
+  "pais": "Argentina",
+  "archivo": "qsl/QSL_LU3DVN_2026-12_EV.webp"
  },
  {
   "indicativo": "DU8HC",
@@ -609,11 +625,19 @@
  },
  {
   "indicativo": "XE2XEH",
-  "codigo": "V232VZ",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:24:10",
+  "codigo": "62ZCZJ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:40",
   "pais": "México",
-  "archivo": "qsl/QSL_XE2XEH_2026-11.webp"
+  "archivo": "qsl/QSL_XE2XEH_2026-12.webp"
+ },
+ {
+  "indicativo": "XE2XEH",
+  "codigo": "9RY3FN",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:41",
+  "pais": "México",
+  "archivo": "qsl/QSL_XE2XEH_2026-12_EV.webp"
  },
  {
   "indicativo": "HC3RB",
@@ -649,11 +673,19 @@
  },
  {
   "indicativo": "EA1L",
-  "codigo": "ZDNAY3",
-  "mes": "2026-11",
-  "fecha": "2026-11-17 03:29:10",
+  "codigo": "94XGTE",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:31",
   "pais": "España",
-  "archivo": "qsl/QSL_EA1L_2026-11.webp"
+  "archivo": "qsl/QSL_EA1L_2026-12.webp"
+ },
+ {
+  "indicativo": "EA1L",
+  "codigo": "KV4CJ9",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:32",
+  "pais": "España",
+  "archivo": "qsl/QSL_EA1L_2026-12_EV.webp"
  },
  {
   "indicativo": "EA1HJA",
@@ -2561,19 +2593,19 @@
  },
  {
   "indicativo": "EA2AUK",
-  "codigo": "NTP3FB",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:54:23",
+  "codigo": "Q9H27V",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:26",
   "pais": "España",
-  "archivo": "qsl/QSL_EA2AUK_2026-11.webp"
+  "archivo": "qsl/QSL_EA2AUK_2026-12.webp"
  },
  {
   "indicativo": "EA2AUK",
-  "codigo": "CZYKYN",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:54:29",
+  "codigo": "JJX3CK",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:29",
   "pais": "España",
-  "archivo": "qsl/QSL_EA2AUK_2026-11_EV.webp"
+  "archivo": "qsl/QSL_EA2AUK_2026-12_EV.webp"
  },
  {
   "indicativo": "EA3CU",
@@ -3001,19 +3033,19 @@
  },
  {
   "indicativo": "XE2DYR",
-  "codigo": "4SQR33",
-  "mes": "2026-11",
-  "fecha": "2026-11-06 02:19:40",
+  "codigo": "HRPFZT",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:40",
   "pais": "México",
-  "archivo": "qsl/QSL_XE2DYR_2026-11.webp"
+  "archivo": "qsl/QSL_XE2DYR_2026-12.webp"
  },
  {
   "indicativo": "XE2DYR",
-  "codigo": "BUNJD2",
-  "mes": "2026-11",
-  "fecha": "2026-11-06 02:19:47",
+  "codigo": "BA84S7",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:41",
   "pais": "México",
-  "archivo": "qsl/QSL_XE2DYR_2026-11_EV.webp"
+  "archivo": "qsl/QSL_XE2DYR_2026-12_EV.webp"
  },
  {
   "indicativo": "LU7FWM",
@@ -3433,19 +3465,19 @@
  },
  {
   "indicativo": "XE2PDV",
-  "codigo": "MR693K",
-  "mes": "2026-11",
-  "fecha": "2026-11-02 00:14:21",
-  "pais": "Mexico",
-  "archivo": "qsl/QSL_XE2PDV_2026-11.webp"
+  "codigo": "6R5Z83",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:40",
+  "pais": "México",
+  "archivo": "qsl/QSL_XE2PDV_2026-12.webp"
  },
  {
   "indicativo": "XE2PDV",
-  "codigo": "GSQPZK",
-  "mes": "2026-11",
-  "fecha": "2026-11-02 00:14:35",
-  "pais": "Mexico",
-  "archivo": "qsl/QSL_XE2PDV_2026-11_EV.webp"
+  "codigo": "X2HR84",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:41",
+  "pais": "México",
+  "archivo": "qsl/QSL_XE2PDV_2026-12_EV.webp"
  },
  {
   "indicativo": "YD2VAL",
@@ -3505,19 +3537,19 @@
  },
  {
   "indicativo": "LU8ANS",
-  "codigo": "9YGMEJ",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:56:19",
+  "codigo": "K792SG",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:43",
   "pais": "Argentina",
-  "archivo": "qsl/QSL_LU8ANS_2026-11.webp"
+  "archivo": "qsl/QSL_LU8ANS_2026-12.webp"
  },
  {
   "indicativo": "LU8ANS",
-  "codigo": "FH2K7M",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:56:23",
+  "codigo": "9BGSGP",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:44",
   "pais": "Argentina",
-  "archivo": "qsl/QSL_LU8ANS_2026-11_EV.webp"
+  "archivo": "qsl/QSL_LU8ANS_2026-12_EV.webp"
  },
  {
   "indicativo": "EA4EOG",
@@ -4249,11 +4281,19 @@
  },
  {
   "indicativo": "CT2IOK",
-  "codigo": "UBCFCE",
-  "mes": "2026-11",
-  "fecha": "2026-11-14 15:55:16",
+  "codigo": "HTZJMC",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:24",
   "pais": "Portugal",
-  "archivo": "qsl/QSL_CT2IOK_2026-11.webp"
+  "archivo": "qsl/QSL_CT2IOK_2026-12.webp"
+ },
+ {
+  "indicativo": "CT2IOK",
+  "codigo": "Y89RFC",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:25",
+  "pais": "Portugal",
+  "archivo": "qsl/QSL_CT2IOK_2026-12_EV.webp"
  },
  {
   "indicativo": "ZL4VM",
@@ -4721,19 +4761,19 @@
  },
  {
   "indicativo": "SV3BSF",
-  "codigo": "GCFMZN",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:43:35",
+  "codigo": "2GGZCU",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:37",
   "pais": "Grecia",
-  "archivo": "qsl/QSL_SV3BSF_2026-11.webp"
+  "archivo": "qsl/QSL_SV3BSF_2026-12.webp"
  },
  {
   "indicativo": "SV3BSF",
-  "codigo": "7H9QYT",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:43:39",
+  "codigo": "SCPJ3H",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:38",
   "pais": "Grecia",
-  "archivo": "qsl/QSL_SV3BSF_2026-11_EV.webp"
+  "archivo": "qsl/QSL_SV3BSF_2026-12_EV.webp"
  },
  {
   "indicativo": "4Z5VK",
@@ -4801,19 +4841,19 @@
  },
  {
   "indicativo": "SV3SKM",
-  "codigo": "XR3XYH",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 00:08:12",
+  "codigo": "DRYGPU",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:37",
   "pais": "Grecia",
-  "archivo": "qsl/QSL_SV3SKM_2026-11.webp"
+  "archivo": "qsl/QSL_SV3SKM_2026-12.webp"
  },
  {
   "indicativo": "SV3SKM",
-  "codigo": "3EMYCN",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 00:08:16",
+  "codigo": "PD8U6S",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:38",
   "pais": "Grecia",
-  "archivo": "qsl/QSL_SV3SKM_2026-11_EV.webp"
+  "archivo": "qsl/QSL_SV3SKM_2026-12_EV.webp"
  },
  {
   "indicativo": "IW3QVF",
@@ -6105,11 +6145,19 @@
  },
  {
   "indicativo": "ZS1MDT",
-  "codigo": "3UYPQP",
-  "mes": "2026-11",
-  "fecha": "2026-11-10 05:51:38",
+  "codigo": "FH4RS6",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:56",
   "pais": "Sudáfrica",
-  "archivo": "qsl/QSL_ZS1MDT_2026-11.webp"
+  "archivo": "qsl/QSL_ZS1MDT_2026-12.webp"
+ },
+ {
+  "indicativo": "ZS1MDT",
+  "codigo": "8MNCY7",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:57",
+  "pais": "Sudáfrica",
+  "archivo": "qsl/QSL_ZS1MDT_2026-12_EV.webp"
  },
  {
   "indicativo": "ZS1RB",
@@ -7969,19 +8017,19 @@
  },
  {
   "indicativo": "LA6GGA",
-  "codigo": "KFX8Y5",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:43:17",
+  "codigo": "E5F8XK",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:35",
   "pais": "Noruega",
-  "archivo": "qsl/QSL_LA6GGA_2026-11.webp"
+  "archivo": "qsl/QSL_LA6GGA_2026-12.webp"
  },
  {
   "indicativo": "LA6GGA",
-  "codigo": "ZGMNZS",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:43:22",
+  "codigo": "PSSVXB",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:36",
   "pais": "Noruega",
-  "archivo": "qsl/QSL_LA6GGA_2026-11_EV.webp"
+  "archivo": "qsl/QSL_LA6GGA_2026-12_EV.webp"
  },
  {
   "indicativo": "PD4WK",
@@ -8033,19 +8081,19 @@
  },
  {
   "indicativo": "RC3C",
-  "codigo": "QT8KFF",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:52:21",
+  "codigo": "FWMNG9",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:30",
   "pais": "Rusia",
-  "archivo": "qsl/QSL_RC3C_2026-11.webp"
+  "archivo": "qsl/QSL_RC3C_2026-12.webp"
  },
  {
   "indicativo": "RC3C",
-  "codigo": "T6G623",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:52:25",
+  "codigo": "WN8KXA",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:35",
   "pais": "Rusia",
-  "archivo": "qsl/QSL_RC3C_2026-11_EV.webp"
+  "archivo": "qsl/QSL_RC3C_2026-12_EV.webp"
  },
  {
   "indicativo": "HA3MGA",
@@ -8945,19 +8993,19 @@
  },
  {
   "indicativo": "OE8CKK",
-  "codigo": "TQZX4V",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:45:50",
+  "codigo": "G6VG4V",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:26",
   "pais": "Austria",
-  "archivo": "qsl/QSL_OE8CKK_2026-11.webp"
+  "archivo": "qsl/QSL_OE8CKK_2026-12.webp"
  },
  {
   "indicativo": "OE8CKK",
-  "codigo": "JJKY96",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 05:45:54",
+  "codigo": "HWQ7XM",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:27",
   "pais": "Austria",
-  "archivo": "qsl/QSL_OE8CKK_2026-11_EV.webp"
+  "archivo": "qsl/QSL_OE8CKK_2026-12_EV.webp"
  },
  {
   "indicativo": "ZA1MM",
@@ -10193,19 +10241,19 @@
  },
  {
   "indicativo": "SA4MDN",
-  "codigo": "HPZ48T",
-  "mes": "2026-11",
-  "fecha": "2026-11-03 06:35:57",
+  "codigo": "4P8P8H",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:50",
   "pais": "Suecia",
-  "archivo": "qsl/QSL_SA4MDN_2026-11.webp"
+  "archivo": "qsl/QSL_SA4MDN_2026-12.webp"
  },
  {
   "indicativo": "SA4MDN",
-  "codigo": "ZCNDC6",
-  "mes": "2026-11",
-  "fecha": "2026-11-03 06:36:05",
+  "codigo": "JES5NZ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:50",
   "pais": "Suecia",
-  "archivo": "qsl/QSL_SA4MDN_2026-11_EV.webp"
+  "archivo": "qsl/QSL_SA4MDN_2026-12_EV.webp"
  },
  {
   "indicativo": "IW1BND",
@@ -10457,19 +10505,19 @@
  },
  {
   "indicativo": "LA4XNA",
-  "codigo": "XJB3MV",
-  "mes": "2026-11",
-  "fecha": "2026-11-03 05:55:54",
+  "codigo": "KDBFEZ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:55",
   "pais": "Noruega",
-  "archivo": "qsl/QSL_LA4XNA_2026-11.webp"
+  "archivo": "qsl/QSL_LA4XNA_2026-12.webp"
  },
  {
   "indicativo": "LA4XNA",
-  "codigo": "MJZAKA",
-  "mes": "2026-11",
-  "fecha": "2026-11-03 05:56:00",
+  "codigo": "DSCSSH",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:56",
   "pais": "Noruega",
-  "archivo": "qsl/QSL_LA4XNA_2026-11_EV.webp"
+  "archivo": "qsl/QSL_LA4XNA_2026-12_EV.webp"
  },
  {
   "indicativo": "YU1INO",
@@ -11105,19 +11153,19 @@
  },
  {
   "indicativo": "HS9LWR",
-  "codigo": "GVFPDC",
-  "mes": "2026-11",
-  "fecha": "2026-11-05 06:33:15",
+  "codigo": "TBV5H5",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:33",
   "pais": "Tailandia",
-  "archivo": "qsl/QSL_HS9LWR_2026-11.webp"
+  "archivo": "qsl/QSL_HS9LWR_2026-12.webp"
  },
  {
   "indicativo": "HS9LWR",
-  "codigo": "ABJNMA",
-  "mes": "2026-11",
-  "fecha": "2026-11-05 06:33:21",
+  "codigo": "49FYHK",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:34",
   "pais": "Tailandia",
-  "archivo": "qsl/QSL_HS9LWR_2026-11_EV.webp"
+  "archivo": "qsl/QSL_HS9LWR_2026-12_EV.webp"
  },
  {
   "indicativo": "TA6ATK",
@@ -17793,11 +17841,19 @@
  },
  {
   "indicativo": "CT5IPX",
-  "codigo": "XPGWFC",
-  "mes": "2026-11",
-  "fecha": "2026-11-08 00:01:04",
+  "codigo": "JA7D4Y",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:27",
   "pais": "Portugal",
-  "archivo": "qsl/QSL_CT5IPX_2026-11.webp"
+  "archivo": "qsl/QSL_CT5IPX_2026-12.webp"
+ },
+ {
+  "indicativo": "CT5IPX",
+  "codigo": "EZ9JA7",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:28",
+  "pais": "Portugal",
+  "archivo": "qsl/QSL_CT5IPX_2026-12_EV.webp"
  },
  {
   "indicativo": "VE7AV",
@@ -20617,11 +20673,19 @@
  },
  {
   "indicativo": "CT1BEG",
-  "codigo": "R96NY5",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 10:37:19",
+  "codigo": "27R5FC",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:58",
   "pais": "Portugal",
-  "archivo": "qsl/QSL_CT1BEG_2026-11.webp"
+  "archivo": "qsl/QSL_CT1BEG_2026-12.webp"
+ },
+ {
+  "indicativo": "CT1BEG",
+  "codigo": "NWT5ST",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:59",
+  "pais": "Portugal",
+  "archivo": "qsl/QSL_CT1BEG_2026-12_EV.webp"
  },
  {
   "indicativo": "LB3FK",
@@ -20777,11 +20841,19 @@
  },
  {
   "indicativo": "S55G",
-  "codigo": "VBBU99",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 16:54:42",
+  "codigo": "2BJ3WN",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:29",
   "pais": "Eslovenia",
-  "archivo": "qsl/QSL_S55G_2026-11.webp"
+  "archivo": "qsl/QSL_S55G_2026-12.webp"
+ },
+ {
+  "indicativo": "S55G",
+  "codigo": "MC93FW",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:30",
+  "pais": "Eslovenia",
+  "archivo": "qsl/QSL_S55G_2026-12_EV.webp"
  },
  {
   "indicativo": "TA2KE",
@@ -20833,11 +20905,19 @@
  },
  {
   "indicativo": "E73JHI",
-  "codigo": "2B5GZR",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 17:07:12",
+  "codigo": "JQJWYC",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:30",
   "pais": "Bosnia-Herzegovina",
-  "archivo": "qsl/QSL_E73JHI_2026-11.webp"
+  "archivo": "qsl/QSL_E73JHI_2026-12.webp"
+ },
+ {
+  "indicativo": "E73JHI",
+  "codigo": "9JCKB6",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:31",
+  "pais": "Bosnia-Herzegovina",
+  "archivo": "qsl/QSL_E73JHI_2026-12_EV.webp"
  },
  {
   "indicativo": "A93MO",
@@ -20969,11 +21049,19 @@
  },
  {
   "indicativo": "4S7RS",
-  "codigo": "AEUZRE",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:20:04",
+  "codigo": "5Q7TXY",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:18",
   "pais": "Sri Lanka",
-  "archivo": "qsl/QSL_4S7RS_2026-11.webp"
+  "archivo": "qsl/QSL_4S7RS_2026-12.webp"
+ },
+ {
+  "indicativo": "4S7RS",
+  "codigo": "RHTPPD",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:19",
+  "pais": "Sri Lanka",
+  "archivo": "qsl/QSL_4S7RS_2026-12_EV.webp"
  },
  {
   "indicativo": "GM7PKT",
@@ -20993,11 +21081,19 @@
  },
  {
   "indicativo": "LA1H",
-  "codigo": "T8799K",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:20:11",
+  "codigo": "HMRUYA",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:51",
   "pais": "Noruega",
-  "archivo": "qsl/QSL_LA1H_2026-11.webp"
+  "archivo": "qsl/QSL_LA1H_2026-12.webp"
+ },
+ {
+  "indicativo": "LA1H",
+  "codigo": "VHEWDU",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:52",
+  "pais": "Noruega",
+  "archivo": "qsl/QSL_LA1H_2026-12_EV.webp"
  },
  {
   "indicativo": "E77KB",
@@ -21073,11 +21169,19 @@
  },
  {
   "indicativo": "OE8ADF",
-  "codigo": "Y6K4QG",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:21:48",
+  "codigo": "2569KF",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:07",
   "pais": "Austria",
-  "archivo": "qsl/QSL_OE8ADF_2026-11.webp"
+  "archivo": "qsl/QSL_OE8ADF_2026-12.webp"
+ },
+ {
+  "indicativo": "OE8ADF",
+  "codigo": "AV27VX",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:08",
+  "pais": "Austria",
+  "archivo": "qsl/QSL_OE8ADF_2026-12_EV.webp"
  },
  {
   "indicativo": "ZL1TIG",
@@ -21105,19 +21209,35 @@
  },
  {
   "indicativo": "9A3ETW",
-  "codigo": "6T8U9E",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:22:49",
+  "codigo": "8CP5PJ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:42",
   "pais": "Croacia",
-  "archivo": "qsl/QSL_9A3ETW_2026-11.webp"
+  "archivo": "qsl/QSL_9A3ETW_2026-12.webp"
+ },
+ {
+  "indicativo": "9A3ETW",
+  "codigo": "TP5J46",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:43",
+  "pais": "Croacia",
+  "archivo": "qsl/QSL_9A3ETW_2026-12_EV.webp"
  },
  {
   "indicativo": "R7MX",
-  "codigo": "66WS4A",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:23:02",
+  "codigo": "4B45AZ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:02",
   "pais": "Rusia",
-  "archivo": "qsl/QSL_R7MX_2026-11.webp"
+  "archivo": "qsl/QSL_R7MX_2026-12.webp"
+ },
+ {
+  "indicativo": "R7MX",
+  "codigo": "ASKQJ9",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:03",
+  "pais": "Rusia",
+  "archivo": "qsl/QSL_R7MX_2026-12_EV.webp"
  },
  {
   "indicativo": "OH1KAO",
@@ -21169,11 +21289,19 @@
  },
  {
   "indicativo": "4S7GGA",
-  "codigo": "YATUMR",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:24:58",
+  "codigo": "4YU6Y4",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:09",
   "pais": "Sri Lanka",
-  "archivo": "qsl/QSL_4S7GGA_2026-11.webp"
+  "archivo": "qsl/QSL_4S7GGA_2026-12.webp"
+ },
+ {
+  "indicativo": "4S7GGA",
+  "codigo": "Y3U2RV",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:10",
+  "pais": "Sri Lanka",
+  "archivo": "qsl/QSL_4S7GGA_2026-12_EV.webp"
  },
  {
   "indicativo": "VU3FGJ",
@@ -21257,11 +21385,19 @@
  },
  {
   "indicativo": "ZL1JK",
-  "codigo": "56RQN9",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 20:36:41",
+  "codigo": "9W3Q8X",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:05",
   "pais": "Nueva Zelanda",
-  "archivo": "qsl/QSL_ZL1JK_2026-11.webp"
+  "archivo": "qsl/QSL_ZL1JK_2026-12.webp"
+ },
+ {
+  "indicativo": "ZL1JK",
+  "codigo": "WABENF",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:06",
+  "pais": "Nueva Zelanda",
+  "archivo": "qsl/QSL_ZL1JK_2026-12_EV.webp"
  },
  {
   "indicativo": "9W2XDG",
@@ -21441,11 +21577,19 @@
  },
  {
   "indicativo": "DG3YEL",
-  "codigo": "S6EPUA",
-  "mes": "2026-11",
-  "fecha": "2026-11-14 00:03:17",
+  "codigo": "AT2CV5",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:53",
   "pais": "Alemania",
-  "archivo": "qsl/QSL_DG3YEL_2026-11.webp"
+  "archivo": "qsl/QSL_DG3YEL_2026-12.webp"
+ },
+ {
+  "indicativo": "DG3YEL",
+  "codigo": "RN5VYH",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:54",
+  "pais": "Alemania",
+  "archivo": "qsl/QSL_DG3YEL_2026-12_EV.webp"
  },
  {
   "indicativo": "SQ8M",
@@ -21585,11 +21729,19 @@
  },
  {
   "indicativo": "G4KWT",
-  "codigo": "AYZP2U",
-  "mes": "2026-11",
-  "fecha": "2026-11-14 00:16:55",
+  "codigo": "FPRTDS",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:06",
   "pais": "Reino Unido",
-  "archivo": "qsl/QSL_G4KWT_2026-11.webp"
+  "archivo": "qsl/QSL_G4KWT_2026-12.webp"
+ },
+ {
+  "indicativo": "G4KWT",
+  "codigo": "Z7XJYE",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:11",
+  "pais": "Reino Unido",
+  "archivo": "qsl/QSL_G4KWT_2026-12_EV.webp"
  },
  {
   "indicativo": "VE2ND",
@@ -21825,11 +21977,19 @@
  },
  {
   "indicativo": "SV1QVW",
-  "codigo": "U7GJFH",
-  "mes": "2026-11",
-  "fecha": "2026-11-14 04:14:58",
+  "codigo": "KK79SX",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:26",
   "pais": "Grecia",
-  "archivo": "qsl/QSL_SV1QVW_2026-11.webp"
+  "archivo": "qsl/QSL_SV1QVW_2026-12.webp"
+ },
+ {
+  "indicativo": "SV1QVW",
+  "codigo": "3WQE7B",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:27",
+  "pais": "Grecia",
+  "archivo": "qsl/QSL_SV1QVW_2026-12_EV.webp"
  },
  {
   "indicativo": "DW1LFD",
@@ -22465,11 +22625,19 @@
  },
  {
   "indicativo": "DG8NFO",
-  "codigo": "4S45KN",
-  "mes": "2026-11",
-  "fecha": "2026-11-15 05:10:34",
+  "codigo": "CQ89YG",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:35",
   "pais": "Alemania",
-  "archivo": "qsl/QSL_DG8NFO_2026-11.webp"
+  "archivo": "qsl/QSL_DG8NFO_2026-12.webp"
+ },
+ {
+  "indicativo": "DG8NFO",
+  "codigo": "A82K9Z",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:36",
+  "pais": "Alemania",
+  "archivo": "qsl/QSL_DG8NFO_2026-12_EV.webp"
  },
  {
   "indicativo": "DK8HC",
@@ -22857,11 +23025,19 @@
  },
  {
   "indicativo": "S55VL",
-  "codigo": "FWQ5BC",
-  "mes": "2026-11",
-  "fecha": "2026-11-15 16:31:18",
+  "codigo": "X7VEE2",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:46",
   "pais": "Eslovenia",
-  "archivo": "qsl/QSL_S55VL_2026-11.webp"
+  "archivo": "qsl/QSL_S55VL_2026-12.webp"
+ },
+ {
+  "indicativo": "S55VL",
+  "codigo": "YV62CQ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:48",
+  "pais": "Eslovenia",
+  "archivo": "qsl/QSL_S55VL_2026-12_EV.webp"
  },
  {
   "indicativo": "IW0HKN",
@@ -23033,11 +23209,19 @@
  },
  {
   "indicativo": "VE3GXV",
-  "codigo": "8U2QCV",
-  "mes": "2026-11",
-  "fecha": "2026-11-16 00:00:24",
+  "codigo": "NQ53BR",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:34",
   "pais": "Canadá",
-  "archivo": "qsl/QSL_VE3GXV_2026-11.webp"
+  "archivo": "qsl/QSL_VE3GXV_2026-12.webp"
+ },
+ {
+  "indicativo": "VE3GXV",
+  "codigo": "K5WHDT",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:34",
+  "pais": "Canadá",
+  "archivo": "qsl/QSL_VE3GXV_2026-12_EV.webp"
  },
  {
   "indicativo": "SP1KIT",
@@ -23081,11 +23265,19 @@
  },
  {
   "indicativo": "F4EEX",
-  "codigo": "XKBHS4",
-  "mes": "2026-11",
-  "fecha": "2026-11-16 00:04:21",
+  "codigo": "Q7WHC7",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:22",
   "pais": "Francia",
-  "archivo": "qsl/QSL_F4EEX_2026-11.webp"
+  "archivo": "qsl/QSL_F4EEX_2026-12.webp"
+ },
+ {
+  "indicativo": "F4EEX",
+  "codigo": "DVGTHE",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:23",
+  "pais": "Francia",
+  "archivo": "qsl/QSL_F4EEX_2026-12_EV.webp"
  },
  {
   "indicativo": "SV1HDS",
@@ -23169,11 +23361,19 @@
  },
  {
   "indicativo": "IZ6LQW",
-  "codigo": "XKE8N3",
-  "mes": "2026-11",
-  "fecha": "2026-11-16 00:09:53",
+  "codigo": "JT4RYB",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:31",
   "pais": "Italia",
-  "archivo": "qsl/QSL_IZ6LQW_2026-11.webp"
+  "archivo": "qsl/QSL_IZ6LQW_2026-12.webp"
+ },
+ {
+  "indicativo": "IZ6LQW",
+  "codigo": "SBQMNB",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:32",
+  "pais": "Italia",
+  "archivo": "qsl/QSL_IZ6LQW_2026-12_EV.webp"
  },
  {
   "indicativo": "UA3AAT",
@@ -23345,19 +23545,35 @@
  },
  {
   "indicativo": "OE3CGG",
-  "codigo": "5AJNQ7",
-  "mes": "2026-11",
-  "fecha": "2026-11-16 03:00:02",
+  "codigo": "G4H4TA",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:11",
   "pais": "Austria",
-  "archivo": "qsl/QSL_OE3CGG_2026-11.webp"
+  "archivo": "qsl/QSL_OE3CGG_2026-12.webp"
+ },
+ {
+  "indicativo": "OE3CGG",
+  "codigo": "JSV2ND",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:12",
+  "pais": "Austria",
+  "archivo": "qsl/QSL_OE3CGG_2026-12_EV.webp"
  },
  {
   "indicativo": "OE6CGG",
-  "codigo": "6YPFSE",
-  "mes": "2026-11",
-  "fecha": "2026-11-16 03:00:03",
+  "codigo": "EPJB7E",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:13",
   "pais": "Austria",
-  "archivo": "qsl/QSL_OE6CGG_2026-11.webp"
+  "archivo": "qsl/QSL_OE6CGG_2026-12.webp"
+ },
+ {
+  "indicativo": "OE6CGG",
+  "codigo": "ZCGSJM",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:14",
+  "pais": "Austria",
+  "archivo": "qsl/QSL_OE6CGG_2026-12_EV.webp"
  },
  {
   "indicativo": "OE1SMC",
@@ -23369,27 +23585,51 @@
  },
  {
   "indicativo": "R1ZBP",
-  "codigo": "8R42PV",
-  "mes": "2026-11",
-  "fecha": "2026-11-16 03:00:05",
+  "codigo": "ZZ7EQZ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:16",
   "pais": "Rusia",
-  "archivo": "qsl/QSL_R1ZBP_2026-11.webp"
+  "archivo": "qsl/QSL_R1ZBP_2026-12.webp"
+ },
+ {
+  "indicativo": "R1ZBP",
+  "codigo": "KWJU38",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:17",
+  "pais": "Rusia",
+  "archivo": "qsl/QSL_R1ZBP_2026-12_EV.webp"
  },
  {
   "indicativo": "5B4SNM",
-  "codigo": "87CGQ2",
-  "mes": "2026-11",
-  "fecha": "2026-11-16 03:00:07",
+  "codigo": "4JN5GF",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:15",
   "pais": "Chipre",
-  "archivo": "qsl/QSL_5B4SNM_2026-11.webp"
+  "archivo": "qsl/QSL_5B4SNM_2026-12.webp"
+ },
+ {
+  "indicativo": "5B4SNM",
+  "codigo": "S39T7N",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:15",
+  "pais": "Chipre",
+  "archivo": "qsl/QSL_5B4SNM_2026-12_EV.webp"
  },
  {
   "indicativo": "LA2USA",
-  "codigo": "F6P7T3",
-  "mes": "2026-11",
-  "fecha": "2026-11-16 03:00:08",
+  "codigo": "UC7BMA",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:22",
   "pais": "Noruega",
-  "archivo": "qsl/QSL_LA2USA_2026-11.webp"
+  "archivo": "qsl/QSL_LA2USA_2026-12.webp"
+ },
+ {
+  "indicativo": "LA2USA",
+  "codigo": "DQ8AYC",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:23",
+  "pais": "Noruega",
+  "archivo": "qsl/QSL_LA2USA_2026-12_EV.webp"
  },
  {
   "indicativo": "VU2VEW",
@@ -23593,11 +23833,19 @@
  },
  {
   "indicativo": "BI4KVT",
-  "codigo": "5BMRCR",
-  "mes": "2026-11",
-  "fecha": "2026-11-17 00:02:43",
+  "codigo": "BAEWP8",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:44",
   "pais": "China",
-  "archivo": "qsl/QSL_BI4KVT_2026-11.webp"
+  "archivo": "qsl/QSL_BI4KVT_2026-12.webp"
+ },
+ {
+  "indicativo": "BI4KVT",
+  "codigo": "E7U5XM",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:45",
+  "pais": "China",
+  "archivo": "qsl/QSL_BI4KVT_2026-12_EV.webp"
  },
  {
   "indicativo": "SQ8DSS",
@@ -23825,19 +24073,35 @@
  },
  {
   "indicativo": "IU2PLZ",
-  "codigo": "9FM692",
-  "mes": "2026-11",
-  "fecha": "2026-11-17 05:25:03",
+  "codigo": "AJ4S4W",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:20",
   "pais": "Italia",
-  "archivo": "qsl/QSL_IU2PLZ_2026-11.webp"
+  "archivo": "qsl/QSL_IU2PLZ_2026-12.webp"
+ },
+ {
+  "indicativo": "IU2PLZ",
+  "codigo": "M93PCC",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:21",
+  "pais": "Italia",
+  "archivo": "qsl/QSL_IU2PLZ_2026-12_EV.webp"
  },
  {
   "indicativo": "M0GQS",
-  "codigo": "JSW6JY",
-  "mes": "2026-11",
-  "fecha": "2026-11-17 05:25:08",
+  "codigo": "VFFMXX",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:46",
   "pais": "Reino Unido",
-  "archivo": "qsl/QSL_M0GQS_2026-11.webp"
+  "archivo": "qsl/QSL_M0GQS_2026-12.webp"
+ },
+ {
+  "indicativo": "M0GQS",
+  "codigo": "HTM3X8",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:47",
+  "pais": "Reino Unido",
+  "archivo": "qsl/QSL_M0GQS_2026-12_EV.webp"
  },
  {
   "indicativo": "S59ZO",
@@ -23897,11 +24161,19 @@
  },
  {
   "indicativo": "GM5ELE",
-  "codigo": "4PBH75",
-  "mes": "2026-11",
-  "fecha": "2026-11-17 05:29:29",
+  "codigo": "XWXX2U",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:39",
   "pais": "Escocia",
-  "archivo": "qsl/QSL_GM5ELE_2026-11.webp"
+  "archivo": "qsl/QSL_GM5ELE_2026-12.webp"
+ },
+ {
+  "indicativo": "GM5ELE",
+  "codigo": "DZUB4C",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:40",
+  "pais": "Escocia",
+  "archivo": "qsl/QSL_GM5ELE_2026-12_EV.webp"
  },
  {
   "indicativo": "VU3KFK",
@@ -23993,11 +24265,19 @@
  },
  {
   "indicativo": "OH6GAP",
-  "codigo": "PX2V2J",
-  "mes": "2026-11",
-  "fecha": "2026-11-17 05:47:12",
+  "codigo": "96T9UN",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:01",
   "pais": "Finlandia",
-  "archivo": "qsl/QSL_OH6GAP_2026-11.webp"
+  "archivo": "qsl/QSL_OH6GAP_2026-12.webp"
+ },
+ {
+  "indicativo": "OH6GAP",
+  "codigo": "K64GX6",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:02",
+  "pais": "Finlandia",
+  "archivo": "qsl/QSL_OH6GAP_2026-12_EV.webp"
  },
  {
   "indicativo": "G4ZJH",
@@ -25105,19 +25385,35 @@
  },
  {
   "indicativo": "BI1QLK",
-  "codigo": "W4KT4U",
-  "mes": "2026-11",
-  "fecha": "2026-11-20 00:06:03",
+  "codigo": "FWJNMX",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:50",
   "pais": "China",
-  "archivo": "qsl/QSL_BI1QLK_2026-11.webp"
+  "archivo": "qsl/QSL_BI1QLK_2026-12.webp"
+ },
+ {
+  "indicativo": "BI1QLK",
+  "codigo": "35M7QM",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:50",
+  "pais": "China",
+  "archivo": "qsl/QSL_BI1QLK_2026-12_EV.webp"
  },
  {
   "indicativo": "BG5EFM",
-  "codigo": "CHRTR6",
-  "mes": "2026-11",
-  "fecha": "2026-11-20 00:06:30",
+  "codigo": "TMDDA4",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:57",
   "pais": "China",
-  "archivo": "qsl/QSL_BG5EFM_2026-11.webp"
+  "archivo": "qsl/QSL_BG5EFM_2026-12.webp"
+ },
+ {
+  "indicativo": "BG5EFM",
+  "codigo": "EPPWP3",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:58",
+  "pais": "China",
+  "archivo": "qsl/QSL_BG5EFM_2026-12_EV.webp"
  },
  {
   "indicativo": "BG8ASN",
@@ -32305,11 +32601,19 @@
  },
  {
   "indicativo": "SQ4KDF",
-  "codigo": "KVNCMQ",
-  "mes": "2026-11",
-  "fecha": "2026-11-27 06:09:44",
+  "codigo": "NJ2RJJ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:24",
   "pais": "Polonia",
-  "archivo": "qsl/QSL_SQ4KDF_2026-11.webp"
+  "archivo": "qsl/QSL_SQ4KDF_2026-12.webp"
+ },
+ {
+  "indicativo": "SQ4KDF",
+  "codigo": "H59U93",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:25",
+  "pais": "Polonia",
+  "archivo": "qsl/QSL_SQ4KDF_2026-12_EV.webp"
  },
  {
   "indicativo": "SQ8CTR",
@@ -32537,11 +32841,19 @@
  },
  {
   "indicativo": "ZS1ATX",
-  "codigo": "BX9BUX",
-  "mes": "2026-11",
-  "fecha": "2026-11-27 12:43:35",
+  "codigo": "9EE7D9",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:38",
   "pais": "Sudáfrica",
-  "archivo": "qsl/QSL_ZS1ATX_2026-11.webp"
+  "archivo": "qsl/QSL_ZS1ATX_2026-12.webp"
+ },
+ {
+  "indicativo": "ZS1ATX",
+  "codigo": "SFK7EN",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:39",
+  "pais": "Sudáfrica",
+  "archivo": "qsl/QSL_ZS1ATX_2026-12_EV.webp"
  },
  {
   "indicativo": "M7MHF",
@@ -33862,5 +34174,53 @@
   "fecha": "2026-12-05 00:43:48",
   "pais": "China",
   "archivo": "qsl/QSL_BI4JGM_2026-12_EV.webp"
+ },
+ {
+  "indicativo": "IU4KCH",
+  "codigo": "ERTXZ2",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:48",
+  "pais": "Italia",
+  "archivo": "qsl/QSL_IU4KCH_2026-12.webp"
+ },
+ {
+  "indicativo": "IU4KCH",
+  "codigo": "3TKZH3",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:44:49",
+  "pais": "Italia",
+  "archivo": "qsl/QSL_IU4KCH_2026-12_EV.webp"
+ },
+ {
+  "indicativo": "EI8MAT",
+  "codigo": "RSC3VK",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:03",
+  "pais": "Irlanda",
+  "archivo": "qsl/QSL_EI8MAT_2026-12.webp"
+ },
+ {
+  "indicativo": "EI8MAT",
+  "codigo": "H69JFU",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:45:04",
+  "pais": "Irlanda",
+  "archivo": "qsl/QSL_EI8MAT_2026-12_EV.webp"
+ },
+ {
+  "indicativo": "YV3DCA",
+  "codigo": "9MB8FH",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:33",
+  "pais": "Venezuela",
+  "archivo": "qsl/QSL_YV3DCA_2026-12.webp"
+ },
+ {
+  "indicativo": "YV3DCA",
+  "codigo": "H5H86C",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:46:36",
+  "pais": "Venezuela",
+  "archivo": "qsl/QSL_YV3DCA_2026-12_EV.webp"
  }
 ]
