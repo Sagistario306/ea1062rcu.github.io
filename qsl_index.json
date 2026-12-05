@@ -321,11 +321,19 @@
  },
  {
   "indicativo": "9M2EDU",
-  "codigo": "XXTAZ7",
-  "mes": "2026-11",
-  "fecha": "2026-11-09 14:04:51",
+  "codigo": "B8CZC4",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 03:36:29",
   "pais": "Malasia Occidental",
-  "archivo": "qsl/QSL_9M2EDU_2026-11.webp"
+  "archivo": "qsl/QSL_9M2EDU_2026-12.webp"
+ },
+ {
+  "indicativo": "9M2EDU",
+  "codigo": "R5YXAQ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 03:36:30",
+  "pais": "Malasia Occidental",
+  "archivo": "qsl/QSL_9M2EDU_2026-12_EV.webp"
  },
  {
   "indicativo": "XE2CT",
