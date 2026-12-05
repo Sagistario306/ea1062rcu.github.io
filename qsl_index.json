@@ -4025,19 +4025,19 @@
  },
  {
   "indicativo": "HP1RRA",
-  "codigo": "YGXTWT",
-  "mes": "2026-11",
-  "fecha": "2026-11-06 17:23:43",
+  "codigo": "DSNZSB",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:50:44",
   "pais": "Panamá",
-  "archivo": "qsl/QSL_HP1RRA_2026-11.webp"
+  "archivo": "qsl/QSL_HP1RRA_2026-12.webp"
  },
  {
   "indicativo": "HP1RRA",
-  "codigo": "7ZM5CT",
-  "mes": "2026-11",
-  "fecha": "2026-11-06 17:23:53",
+  "codigo": "8NJVTC",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:50:45",
   "pais": "Panamá",
-  "archivo": "qsl/QSL_HP1RRA_2026-11_EV.webp"
+  "archivo": "qsl/QSL_HP1RRA_2026-12_EV.webp"
  },
  {
   "indicativo": "CX8BLD",
@@ -4049,19 +4049,19 @@
  },
  {
   "indicativo": "9M2EDQ",
-  "codigo": "H3A7NS",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 06:07:48",
+  "codigo": "HMNT8T",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:49:08",
   "pais": "Malasia Occidental",
-  "archivo": "qsl/QSL_9M2EDQ_2026-11.webp"
+  "archivo": "qsl/QSL_9M2EDQ_2026-12.webp"
  },
  {
   "indicativo": "9M2EDQ",
-  "codigo": "H89HEK",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 06:07:53",
+  "codigo": "ZWEPKH",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:49:09",
   "pais": "Malasia Occidental",
-  "archivo": "qsl/QSL_9M2EDQ_2026-11_EV.webp"
+  "archivo": "qsl/QSL_9M2EDQ_2026-12_EV.webp"
  },
  {
   "indicativo": "JA2YSO",
@@ -4409,19 +4409,19 @@
  },
  {
   "indicativo": "VU3PXF",
-  "codigo": "CFVSZY",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 06:00:19",
-  "pais": "India",
-  "archivo": "qsl/QSL_VU3PXF_2026-11.webp"
+  "codigo": "6MGJKT",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:50:06",
+  "pais": "Lakshadweep",
+  "archivo": "qsl/QSL_VU3PXF_2026-12.webp"
  },
  {
   "indicativo": "VU3PXF",
-  "codigo": "JZY5FX",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 06:00:24",
-  "pais": "India",
-  "archivo": "qsl/QSL_VU3PXF_2026-11_EV.webp"
+  "codigo": "ABQAZ9",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:50:08",
+  "pais": "Lakshadweep",
+  "archivo": "qsl/QSL_VU3PXF_2026-12_EV.webp"
  },
  {
   "indicativo": "VU33GN",
@@ -20953,11 +20953,19 @@
  },
  {
   "indicativo": "TF3VP",
-  "codigo": "JS7YYX",
-  "mes": "2026-11",
-  "fecha": "2026-11-13 17:20:31",
+  "codigo": "KQP9Y8",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:50:29",
   "pais": "Islandia",
-  "archivo": "qsl/QSL_TF3VP_2026-11.webp"
+  "archivo": "qsl/QSL_TF3VP_2026-12.webp"
+ },
+ {
+  "indicativo": "TF3VP",
+  "codigo": "5NASHS",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 00:50:32",
+  "pais": "Islandia",
+  "archivo": "qsl/QSL_TF3VP_2026-12_EV.webp"
  },
  {
   "indicativo": "S52O",
