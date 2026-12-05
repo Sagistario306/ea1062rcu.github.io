@@ -25441,11 +25441,19 @@
  },
  {
   "indicativo": "FR1LC",
-  "codigo": "SKCMVQ",
-  "mes": "2026-11",
-  "fecha": "2026-11-19 15:58:50",
+  "codigo": "C967Y2",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 05:20:20",
   "pais": "Reunión",
-  "archivo": "qsl/QSL_FR1LC_2026-11.webp"
+  "archivo": "qsl/QSL_FR1LC_2026-12.webp"
+ },
+ {
+  "indicativo": "FR1LC",
+  "codigo": "WGSFCZ",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 05:20:21",
+  "pais": "Reunión",
+  "archivo": "qsl/QSL_FR1LC_2026-12_EV.webp"
  },
  {
   "indicativo": "TA2SJ",
