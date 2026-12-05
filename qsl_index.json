@@ -34470,5 +34470,21 @@
   "fecha": "2026-12-05 00:56:31",
   "pais": "Filipinas",
   "archivo": "qsl/QSL_DU3JF_2026-12_EV.webp"
+ },
+ {
+  "indicativo": "LX6K",
+  "codigo": "RZUUPP",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:12:06",
+  "pais": "Luxemburgo",
+  "archivo": "qsl/QSL_LX6K_2026-12.webp"
+ },
+ {
+  "indicativo": "LX6K",
+  "codigo": "XDK5MU",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:12:07",
+  "pais": "Luxemburgo",
+  "archivo": "qsl/QSL_LX6K_2026-12_EV.webp"
  }
 ]
