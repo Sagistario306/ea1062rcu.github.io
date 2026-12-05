@@ -26737,11 +26737,19 @@
  },
  {
   "indicativo": "HB3XVJ",
-  "codigo": "86SNUY",
-  "mes": "2026-11",
-  "fecha": "2026-11-22 04:00:50",
+  "codigo": "R48P8A",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:05:21",
   "pais": "Suiza",
-  "archivo": "qsl/QSL_HB3XVJ_2026-11.webp"
+  "archivo": "qsl/QSL_HB3XVJ_2026-12.webp"
+ },
+ {
+  "indicativo": "HB3XVJ",
+  "codigo": "W7PKEE",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:05:22",
+  "pais": "Suiza",
+  "archivo": "qsl/QSL_HB3XVJ_2026-12_EV.webp"
  },
  {
   "indicativo": "DK7JP",
