@@ -10385,19 +10385,19 @@
  },
  {
   "indicativo": "9W2KNZ",
-  "codigo": "JNA9TM",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 06:14:16",
+  "codigo": "WHN862",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:09:54",
   "pais": "Malasia",
-  "archivo": "qsl/QSL_9W2KNZ_2026-11.webp"
+  "archivo": "qsl/QSL_9W2KNZ_2026-12.webp"
  },
  {
   "indicativo": "9W2KNZ",
-  "codigo": "8JDB9F",
-  "mes": "2026-11",
-  "fecha": "2026-11-01 06:14:23",
+  "codigo": "7T8MYF",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:09:55",
   "pais": "Malasia",
-  "archivo": "qsl/QSL_9W2KNZ_2026-11_EV.webp"
+  "archivo": "qsl/QSL_9W2KNZ_2026-12_EV.webp"
  },
  {
   "indicativo": "HK3DG",
@@ -11921,19 +11921,19 @@
  },
  {
   "indicativo": "HB3YDW",
-  "codigo": "2N3T6T",
-  "mes": "2026-11",
-  "fecha": "2026-11-02 01:08:41",
+  "codigo": "5WQ2G5",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:11:17",
   "pais": "Suiza",
-  "archivo": "qsl/QSL_HB3YDW_2026-11.webp"
+  "archivo": "qsl/QSL_HB3YDW_2026-12.webp"
  },
  {
   "indicativo": "HB3YDW",
-  "codigo": "J6GGKK",
-  "mes": "2026-11",
-  "fecha": "2026-11-02 01:08:47",
+  "codigo": "R68QRX",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:11:18",
   "pais": "Suiza",
-  "archivo": "qsl/QSL_HB3YDW_2026-11_EV.webp"
+  "archivo": "qsl/QSL_HB3YDW_2026-12_EV.webp"
  },
  {
   "indicativo": "OE1LAB",
@@ -31873,11 +31873,19 @@
  },
  {
   "indicativo": "HB9GVG",
-  "codigo": "JF46HJ",
-  "mes": "2026-11",
-  "fecha": "2026-11-25 10:57:18",
+  "codigo": "QGJ9NT",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:11:40",
   "pais": "Suiza",
-  "archivo": "qsl/QSL_HB9GVG_2026-11.webp"
+  "archivo": "qsl/QSL_HB9GVG_2026-12.webp"
+ },
+ {
+  "indicativo": "HB9GVG",
+  "codigo": "5Y9QZ5",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 01:11:41",
+  "pais": "Suiza",
+  "archivo": "qsl/QSL_HB9GVG_2026-12_EV.webp"
  },
  {
   "indicativo": "SV1JGM",
