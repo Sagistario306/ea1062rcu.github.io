@@ -24145,11 +24145,19 @@
  },
  {
   "indicativo": "VR2VRT",
-  "codigo": "4CVC4U",
-  "mes": "2026-11",
-  "fecha": "2026-11-17 01:58:41",
+  "codigo": "QQ6W2D",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 07:37:48",
   "pais": "Hong Kong",
-  "archivo": "qsl/QSL_VR2VRT_2026-11.webp"
+  "archivo": "qsl/QSL_VR2VRT_2026-12.webp"
+ },
+ {
+  "indicativo": "VR2VRT",
+  "codigo": "X6FQT2",
+  "mes": "2026-12",
+  "fecha": "2026-12-05 07:37:50",
+  "pais": "Hong Kong",
+  "archivo": "qsl/QSL_VR2VRT_2026-12_EV.webp"
  },
  {
   "indicativo": "BG7OPP",
