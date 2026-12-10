@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DX HONOR ROLL - EA1062RCU</title>
+<link rel="stylesheet" href="style-v10.css">
+<style>
+  .tabla-club { width: 92%; max-width: 900px; margin: 20px auto; border-collapse: collapse;
+                background: #0f172a; color: #f1f5f9; border-radius: 12px; overflow: hidden; }
+  .tabla-club th { background: #1e293b; color: #fbbf24; padding: 12px; text-align: left; }
+  .tabla-club td { padding: 10px 12px; border-top: 1px solid rgba(255,255,255,0.08); }
+  .num-oro { color: #fbbf24; font-weight: bold; font-size: 1.1em; }
+  .nivel { font-weight: bold; padding: 3px 10px; border-radius: 6px; font-size: 0.85em; }
+  .nivel-VIP       { background: #fbbf24; color: #0f172a; }
+  .nivel-ESMERALDA { background: #34d399; color: #0f172a; }
+  .nivel-PLATINUM  { background: #e5e7eb; color: #0f172a; }
+  .nivel-MASTER    { background: #c084fc; color: #0f172a; }
+  .nivel-DIAMOND   { background: #67e8f9; color: #0f172a; }
+  .encabezado-seccion h1 { color: #fbbf24; }
+  .stats-club { text-align: center; color: #94a3b8; margin: 10px 0; }
+  .stats-club strong { color: #4fc3f7; }
+  .contacto { text-align: center; color: #94a3b8; margin: 30px 0 10px; }
+  .contacto a { color: #fbbf24; font-weight: bold; }
+  @media (max-width: 600px) {
+    .tabla-club th, .tabla-club td { padding: 8px 6px; font-size: 0.9em; }
+  }
+  .banner-mesa {
+    max-width: 900px; margin: 0 auto 24px auto;
+    padding: 18px 22px; border-radius: 14px;
+    background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(79,195,247,0.10));
+    border: 1px solid rgba(79,195,247,0.35);
+    color: #e2e8f0; font-size: 0.98rem; text-align: center;
+  }
+  .banner-mesa strong { color: #4fc3f7; }
+  .banner-mesa a { color: #fbbf24; font-weight: bold; text-decoration: none;
+    border-bottom: 1px dotted #fbbf24; }
+  .banner-mesa .botones-mesa { margin-top: 12px; display: flex; justify-content: center;
+    gap: 14px; flex-wrap: wrap; }
+  .banner-mesa .botones-mesa a { display: inline-block; padding: 10px 22px; border-radius: 50px;
+    color: #0f172a; font-weight: bold; text-decoration: none; border-bottom: none; font-size: 0.95rem; }
+  .banner-mesa .botones-mesa .btn-azul { background: linear-gradient(135deg, #3b82f6, #1d4ed8); color: white; }
+  .banner-mesa .botones-mesa .btn-dorado { background: linear-gradient(135deg, #fbbf24, #d97706); color: #0f172a; }
+  .banner-mini { max-width: 900px; margin: 18px auto 0 auto; text-align: center;
+    color: #94a3b8; font-size: 0.85rem; }
+  .banner-mini a { color: #4fc3f7; font-weight: bold; }
+
+  .filtros-club {
+    max-width: 900px; margin: 20px auto 10px auto;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+    padding: 14px 18px; border-radius: 12px;
+    background: #0f172a; border: 1px solid rgba(251,191,36,0.25);
+  }
+  .filtros-club label { color: #fbbf24; font-weight: bold; font-size: 0.9rem; }
+  .filtros-club input[type="text"] {
+    flex: 1 1 200px; min-width: 180px;
+    padding: 10px 14px; border-radius: 8px;
+    background: #1e293b; color: #f1f5f9; border: 1px solid rgba(255,255,255,0.1);
+    font-size: 0.95rem;
+  }
+  .filtros-club input[type="text"]:focus {
+    outline: none; border-color: #fbbf24;
+    box-shadow: 0 0 0 2px rgba(251,191,36,0.25);
+  }
+  .filtros-club select {
+    padding: 10px 14px; border-radius: 8px;
+    background: #1e293b; color: #f1f5f9; border: 1px solid rgba(255,255,255,0.1);
+    font-size: 0.95rem; cursor: pointer; min-width: 180px;
+  }
+  .filtros-club select:focus { outline: none; border-color: #fbbf24; }
+  .contador-filtro {
+    color: #94a3b8; font-size: 0.88rem; margin-left: auto;
+  }
+  .contador-filtro strong { color: #4fc3f7; }
+  .bandera {
+    width: 24px; height: 18px; vertical-align: middle;
+    margin-right: 8px; border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.08);
+    background: #1e293b;
+  }
+  .call-cell { display: flex; align-items: center; }
+  .sin-pais { color: #64748b; font-size: 0.8em; margin-left: 4px; }
+  @media (max-width: 600px) {
+    .filtros-club { flex-direction: column; align-items: stretch; }
+    .contador-filtro { margin-left: 0; text-align: center; }
+    .filtros-club select, .filtros-club input { min-width: auto; }
+  }
+</style>
+</head>
+<body>
+<main class="contenedor-premios">
+  <header class="encabezado-seccion">
+    <h1>🏆 DX HONOR ROLL EA1062RCU</h1>
+    <p>Estaciones que confirmaron su eQSL en QRZ.com — la élite de la reciprocidad.</p>
+    <p class="stats-club" id="stats-club"></p>
+  </header>
+
+  <div class="banner-mesa">
+    🤖 <strong>MESA DE AYUDA 24/7</strong> — ¿El bot te escuchó pero no tienes tu código?<br>
+    Elige tu caso y recupéralo al instante:
+    <div class="botones-mesa">
+      <a class="btn-azul" href="eqsl.html">📮 Con eQSL · buscar mi tarjeta</a>
+      <a class="btn-dorado" href="https://t.me/ea1062rcu_eqsl_bot" target="_blank">
+        🤖 Sin eQSL · pedir código al bot
+      </a>
+    </div>
+    <div style="margin-top:10px; font-size:0.85rem; color:#94a3b8;">
+      En Telegram escribe: <code style="background:#1e293b;padding:2px 6px;border-radius:4px;">/codigo TU_CALL</code>
+    </div>
+  </div>
+
+  <div class="filtros-club">
+    <label for="buscador">🔍</label>
+    <input id="buscador" type="text" placeholder="Buscar por indicativo o país (ej: JA3 o Japón)">
+    <label for="selector-pais">🌍</label>
+    <select id="selector-pais">
+      <option value="">Todos los países</option>
+    </select>
+    <span class="contador-filtro" id="contador-filtro"></span>
+  </div>
+
+  <table class="tabla-club">
+    <thead>
+      <tr><th>#</th><th>Indicativo</th><th>Nivel</th><th>Ingreso</th><th>Conf.</th></tr>
+    </thead>
+    <tbody id="cuerpo-club"></tbody>
+  </table>
+
+  <p style="text-align:center; color:#94a3b8; max-width:600px; margin: 20px auto;">
+    ¿Quieres entrar? Confirma tu eQSL de EA1062RCU en QRZ.com y aparecerás aquí
+    con tu tarjeta dorada. 🤝 Escalera: VIP → ESMERALDA → PLATINUM → MASTER → DIAMOND
+  </p>
+
+  <p class="contacto">
+    📧 Contacto oficial del Club: 
+    <a href="mailto:club.ea1062rcu@gmail.com">club.ea1062rcu@gmail.com</a>
+  </p>
+
+  <p class="banner-mini">
+     ¿Sin código? Pídelo al bot en
+    <a href="https://t.me/ea1062rcu_eqsl_bot" target="_blank">t.me/ea1062rcu_eqsl_bot</a>
+    · <code>/codigo TU_CALL</code>
+  </p>
+
+  <p style="text-align:center;">
+    <a href="index.html" style="color:#3b82f6;">← Inicio</a> ·
+    <a href="eqsl.html" style="color:#3b82f6;"> Buscar mi eQSL</a>
+  </p>
+</main>
+
+<script>
+const DXCC = [
+  ["HB0", "li", "Liechtenstein"],
+  ["CT3", "pt", "Madeira"],
+  ["OH0", "ax", "Islas Åland"],
+  ["UA2", "ru", "Kaliningrado"],
+  ["SV9", "gr", "Creta"],
+  ["J49", "gr", "Creta"],
+  ["SV5", "gr", "Dodecaneso"],
+  ["J45", "gr", "Dodecaneso"],
+  ["ZC4", "gb", "Bases UK en Chipre"],
+  ["OJ0", "fi", "Market Reef"],
+  ["ZB2", "gi", "Gibraltar"],
+  ["1A0", "mt", "SMOM"],
+  ["9M2", "my", "Malasia Occidental"],
+  ["9M4", "my", "Malasia Occidental"],
+  ["9M6", "my", "Malasia Oriental"],
+  ["9M8", "my", "Malasia Oriental"],
+  ["3DA", "sz", "Suazilandia"],
+  ["ZD7", "sh", "Santa Elena"],
+  ["ZD9", "ac", "Ascensión"],
+  ["KH6", "us", "Hawái"],
+  ["KL7", "us", "Alaska"],
+  ["KG4", "us", "Guantánamo Bay"],
+  ["KP3", "pr", "Puerto Rico"],
+  ["KP4", "pr", "Puerto Rico"],
+  ["NP3", "pr", "Puerto Rico"],
+  ["NP4", "pr", "Puerto Rico"],
+  ["KP2", "vi", "Islas Vírgenes US"],
+  ["PJ7", "sx", "San Martín"],
+  ["HK0", "co", "San Andrés y Providencia"],
+  ["3D2", "fj", "Fiyi"],
+  ["EA", "es", "España"],
+  ["EB", "es", "España"],
+  ["EC", "es", "España"],
+  ["ED", "es", "España"],
+  ["EE", "es", "España"],
+  ["EF", "es", "España"],
+  ["EG", "es", "España"],
+  ["EH", "es", "España"],
+  ["DL", "de", "Alemania"],
+  ["DA", "de", "Alemania"],
+  ["DB", "de", "Alemania"],
+  ["DC", "de", "Alemania"],
+  ["DD", "de", "Alemania"],
+  ["DE", "de", "Alemania"],
+  ["DF", "de", "Alemania"],
+  ["DG", "de", "Alemania"],
+  ["DH", "de", "Alemania"],
+  ["DI", "de", "Alemania"],
+  ["DJ", "de", "Alemania"],
+  ["DK", "de", "Alemania"],
+  ["2E", "gb", "Reino Unido"],
+  ["2W", "gb", "Reino Unido"],
+  ["GM", "gb", "Escocia"],
+  ["MM", "gb", "Escocia"],
+  ["GW", "gb", "Gales"],
+  ["MW", "gb", "Gales"],
+  ["GI", "gb", "Irlanda del Norte"],
+  ["MI", "gb", "Irlanda del Norte"],
+  ["TM", "fr", "Francia"],
+  ["TK", "fr", "Córcega"],
+  ["IZ", "it", "Italia"],
+  ["PA", "nl", "Países Bajos"],
+  ["PB", "nl", "Países Bajos"],
+  ["PC", "nl", "Países Bajos"],
+  ["PD", "nl", "Países Bajos"],
+  ["PE", "nl", "Países Bajos"],
+  ["PI", "nl", "Países Bajos"],
+  ["ON", "be", "Bélgica"],
+  ["OO", "be", "Bélgica"],
+  ["OT", "be", "Bélgica"],
+  ["HB", "ch", "Suiza"],
+  ["HE", "ch", "Suiza"],
+  ["OE", "at", "Austria"],
+  ["LX", "lu", "Luxemburgo"],
+  ["3A", "mc", "Mónaco"],
+  ["C3", "ad", "Andorra"],
+  ["CT", "pt", "Portugal"],
+  ["CS", "pt", "Portugal"],
+  ["EI", "ie", "Irlanda"],
+  ["EJ", "ie", "Irlanda"],
+  ["SM", "se", "Suecia"],
+  ["SA", "se", "Suecia"],
+  ["SK", "se", "Suecia"],
+  ["SL", "se", "Suecia"],
+  ["LA", "no", "Noruega"],
+  ["LB", "no", "Noruega"],
+  ["LC", "no", "Noruega"],
+  ["LD", "no", "Noruega"],
+  ["LE", "no", "Noruega"],
+  ["LF", "no", "Noruega"],
+  ["LG", "no", "Noruega"],
+  ["LH", "no", "Noruega"],
+  ["LI", "no", "Noruega"],
+  ["LJ", "no", "Noruega"],
+  ["LK", "no", "Noruega"],
+  ["LL", "no", "Noruega"],
+  ["LM", "no", "Noruega"],
+  ["LN", "no", "Noruega"],
+  ["JW", "no", "Svalbard"],
+  ["JX", "no", "Jan Mayen"],
+  ["OZ", "dk", "Dinamarca"],
+  ["OU", "dk", "Dinamarca"],
+  ["OV", "dk", "Dinamarca"],
+  ["OW", "dk", "Dinamarca"],
+  ["OX", "dk", "Dinamarca"],
+  ["OY", "fo", "Islas Feroe"],
+  ["OH", "fi", "Finlandia"],
+  ["OF", "fi", "Finlandia"],
+  ["OG", "fi", "Finlandia"],
+  ["OI", "fi", "Finlandia"],
+  ["OJ", "fi", "Finlandia"],
+  ["TF", "is", "Islandia"],
+  ["SP", "pl", "Polonia"],
+  ["SQ", "pl", "Polonia"],
+  ["SR", "pl", "Polonia"],
+  ["SN", "pl", "Polonia"],
+  ["SO", "pl", "Polonia"],
+  ["OK", "cz", "República Checa"],
+  ["OL", "cz", "República Checa"],
+  ["OM", "sk", "Eslovaquia"],
+  ["HA", "hu", "Hungría"],
+  ["HG", "hu", "Hungría"],
+  ["YO", "ro", "Rumania"],
+  ["YP", "ro", "Rumania"],
+  ["YQ", "ro", "Rumania"],
+  ["YR", "ro", "Rumania"],
+  ["LZ", "bg", "Bulgaria"],
+  ["UR", "ua", "Ucrania"],
+  ["US", "ua", "Ucrania"],
+  ["UT", "ua", "Ucrania"],
+  ["UU", "ua", "Ucrania"],
+  ["UV", "ua", "Ucrania"],
+  ["UW", "ua", "Ucrania"],
+  ["UX", "ua", "Ucrania"],
+  ["UY", "ua", "Ucrania"],
+  ["UZ", "ua", "Ucrania"],
+  ["ER", "md", "Moldavia"],
+  ["UA", "ru", "Rusia"],
+  ["UB", "ru", "Rusia"],
+  ["UC", "ru", "Rusia"],
+  ["UD", "ru", "Rusia"],
+  ["UE", "ru", "Rusia"],
+  ["UF", "ru", "Rusia"],
+  ["UG", "ru", "Rusia"],
+  ["UH", "ru", "Rusia"],
+  ["UI", "ru", "Rusia"],
+  ["RA", "ru", "Rusia"],
+  ["RB", "ru", "Rusia"],
+  ["RC", "ru", "Rusia"],
+  ["RD", "ru", "Rusia"],
+  ["RE", "ru", "Rusia"],
+  ["RF", "ru", "Rusia"],
+  ["RG", "ru", "Rusia"],
+  ["RH", "ru", "Rusia"],
+  ["RI", "ru", "Rusia"],
+  ["RJ", "ru", "Rusia"],
+  ["RK", "ru", "Rusia"],
+  ["RL", "ru", "Rusia"],
+  ["RM", "ru", "Rusia"],
+  ["RN", "ru", "Rusia"],
+  ["RO", "ru", "Rusia"],
+  ["RP", "ru", "Rusia"],
+  ["RQ", "ru", "Rusia"],
+  ["RR", "ru", "Rusia"],
+  ["RS", "ru", "Rusia"],
+  ["RT", "ru", "Rusia"],
+  ["RU", "ru", "Rusia"],
+  ["RV", "ru", "Rusia"],
+  ["RW", "ru", "Rusia"],
+  ["RX", "ru", "Rusia"],
+  ["RY", "ru", "Rusia"],
+  ["RZ", "ru", "Rusia"],
+  ["ES", "ee", "Estonia"],
+  ["YL", "lv", "Letonia"],
+  ["LY", "lt", "Lituania"],
+  ["SV", "gr", "Grecia"],
+  ["SW", "gr", "Grecia"],
+  ["SX", "gr", "Grecia"],
+  ["SY", "gr", "Grecia"],
+  ["SZ", "gr", "Grecia"],
+  ["J4", "gr", "Grecia"],
+  ["TA", "tr", "Turquía"],
+  ["TB", "tr", "Turquía"],
+  ["TC", "tr", "Turquía"],
+  ["5B", "cy", "Chipre"],
+  ["C4", "cy", "Chipre"],
+  ["P3", "cy", "Chipre"],
+  ["H2", "cy", "Chipre"],
+  ["9H", "mt", "Malta"],
+  ["T7", "sm", "San Marino"],
+  ["HV", "va", "Vaticano"],
+  ["ZA", "al", "Albania"],
+  ["Z3", "mk", "Macedonia del Norte"],
+  ["YU", "rs", "Serbia"],
+  ["YT", "rs", "Serbia"],
+  ["9A", "hr", "Croacia"],
+  ["E7", "ba", "Bosnia-Herzegovina"],
+  ["4O", "me", "Montenegro"],
+  ["Z6", "xk", "Kosovo"],
+  ["S5", "si", "Eslovenia"],
+  ["IS", "it", "Cerdeña"],
+  ["IM", "it", "Cerdeña"],
+  ["IT", "it", "Sicilia"],
+  ["IW", "it", "Sicilia"],
+  ["GD", "im", "Isla de Man"],
+  ["MD", "im", "Isla de Man"],
+  ["GJ", "je", "Jersey"],
+  ["MJ", "je", "Jersey"],
+  ["GU", "gg", "Guernsey"],
+  ["MU", "gg", "Guernsey"],
+  ["JA", "jp", "Japón"],
+  ["JH", "jp", "Japón"],
+  ["JR", "jp", "Japón"],
+  ["JD", "jp", "Minami Torishima"],
+  ["BA", "cn", "China"],
+  ["BD", "cn", "China"],
+  ["BG", "cn", "China"],
+  ["BH", "cn", "China"],
+  ["BI", "cn", "China"],
+  ["BJ", "cn", "China"],
+  ["BL", "cn", "China"],
+  ["BM", "cn", "China"],
+  ["BN", "cn", "China"],
+  ["BO", "cn", "China"],
+  ["BP", "cn", "China"],
+  ["BQ", "cn", "China"],
+  ["BR", "cn", "China"],
+  ["BS", "cn", "China"],
+  ["BT", "cn", "China"],
+  ["BU", "cn", "China"],
+  ["BV", "cn", "China"],
+  ["BW", "cn", "China"],
+  ["BX", "cn", "China"],
+  ["BY", "cn", "China"],
+  ["HL", "kr", "Corea del Sur"],
+  ["6K", "kr", "Corea del Sur"],
+  ["6L", "kr", "Corea del Sur"],
+  ["6M", "kr", "Corea del Sur"],
+  ["6N", "kr", "Corea del Sur"],
+  ["HM", "kp", "Corea del Norte"],
+  ["P5", "kp", "Corea del Norte"],
+  ["BV", "tw", "Taiwán"],
+  ["BM", "tw", "Taiwán"],
+  ["BN", "tw", "Taiwán"],
+  ["BO", "tw", "Taiwán"],
+  ["BP", "tw", "Taiwán"],
+  ["BQ", "tw", "Taiwán"],
+  ["BU", "tw", "Taiwán"],
+  ["BX", "tw", "Taiwán"],
+  ["VR", "hk", "Hong Kong"],
+  ["XX", "mo", "Macao"],
+  ["JT", "mn", "Mongolia"],
+  ["JU", "mn", "Mongolia"],
+  ["JV", "mn", "Mongolia"],
+  ["VU", "in", "India"],
+  ["AT", "in", "India"],
+  ["AU", "in", "India"],
+  ["AW", "in", "India"],
+  ["AX", "in", "India"],
+  ["AY", "in", "India"],
+  ["AZ", "in", "India"],
+  ["VU", "in", "Lakshadweep"],
+  ["AP", "pk", "Pakistán"],
+  ["AQ", "pk", "Pakistán"],
+  ["AR", "pk", "Pakistán"],
+  ["AS", "pk", "Pakistán"],
+  ["S2", "bd", "Bangladesh"],
+  ["4S", "lk", "Sri Lanka"],
+  ["9N", "np", "Nepal"],
+  ["A5", "bt", "Bután"],
+  ["8Q", "mv", "Maldivas"],
+  ["YB", "id", "Indonesia"],
+  ["YC", "id", "Indonesia"],
+  ["YD", "id", "Indonesia"],
+  ["YE", "id", "Indonesia"],
+  ["YF", "id", "Indonesia"],
+  ["YG", "id", "Indonesia"],
+  ["YH", "id", "Indonesia"],
+  ["9M", "my", "Malasia"],
+  ["9W", "my", "Malasia"],
+  ["9V", "sg", "Singapur"],
+  ["DU", "ph", "Filipinas"],
+  ["DV", "ph", "Filipinas"],
+  ["DW", "ph", "Filipinas"],
+  ["DX", "ph", "Filipinas"],
+  ["DY", "ph", "Filipinas"],
+  ["DZ", "ph", "Filipinas"],
+  ["4D", "ph", "Filipinas"],
+  ["4E", "ph", "Filipinas"],
+  ["4F", "ph", "Filipinas"],
+  ["4G", "ph", "Filipinas"],
+  ["4H", "ph", "Filipinas"],
+  ["4I", "ph", "Filipinas"],
+  ["HS", "th", "Tailandia"],
+  ["E2", "th", "Tailandia"],
+  ["XV", "vn", "Vietnam"],
+  ["3W", "vn", "Vietnam"],
+  ["XY", "mm", "Myanmar"],
+  ["XZ", "mm", "Myanmar"],
+  ["XW", "la", "Laos"],
+  ["XU", "kh", "Camboya"],
+  ["V8", "bn", "Brunéi"],
+  ["UN", "kz", "Kazajistán"],
+  ["UO", "kz", "Kazajistán"],
+  ["UP", "kz", "Kazajistán"],
+  ["UQ", "kz", "Kazajistán"],
+  ["UJ", "uz", "Uzbekistán"],
+  ["UK", "uz", "Uzbekistán"],
+  ["UL", "uz", "Uzbekistán"],
+  ["UM", "uz", "Uzbekistán"],
+  ["EZ", "tm", "Turkmenistán"],
+  ["EY", "tj", "Tayikistán"],
+  ["EX", "kg", "Kirguistán"],
+  ["4X", "il", "Israel"],
+  ["4Z", "il", "Israel"],
+  ["OD", "lb", "Líbano"],
+  ["YK", "sy", "Siria"],
+  ["JY", "jo", "Jordania"],
+  ["YI", "iq", "Irak"],
+  ["EP", "ir", "Irán"],
+  ["EQ", "ir", "Irán"],
+  ["HZ", "sa", "Arabia Saudita"],
+  ["7Z", "sa", "Arabia Saudita"],
+  ["8Z", "sa", "Arabia Saudita"],
+  ["9K", "kw", "Kuwait"],
+  ["A9", "bh", "Baréin"],
+  ["A7", "qa", "Qatar"],
+  ["A6", "ae", "Emiratos Árabes Unidos"],
+  ["A4", "om", "Omán"],
+  ["7O", "ye", "Yemen"],
+  ["YA", "af", "Afganistán"],
+  ["T6", "af", "Afganistán"],
+  ["E4", "ps", "Palestina"],
+  ["SU", "eg", "Egipto"],
+  ["CN", "ma", "Marruecos"],
+  ["7X", "dz", "Argelia"],
+  ["7R", "dz", "Argelia"],
+  ["7T", "dz", "Argelia"],
+  ["7U", "dz", "Argelia"],
+  ["7V", "dz", "Argelia"],
+  ["7W", "dz", "Argelia"],
+  ["7Y", "dz", "Argelia"],
+  ["7Z", "dz", "Argelia"],
+  ["3V", "tn", "Túnez"],
+  ["5A", "ly", "Libia"],
+  ["ST", "sd", "Sudán"],
+  ["Z8", "ss", "Sudán del Sur"],
+  ["ET", "et", "Etiopía"],
+  ["E3", "er", "Eritrea"],
+  ["J2", "dj", "Yibuti"],
+  ["T5", "so", "Somalia"],
+  ["6O", "so", "Somalia"],
+  ["5Z", "ke", "Kenia"],
+  ["5H", "tz", "Tanzania"],
+  ["5I", "tz", "Tanzania"],
+  ["5X", "ug", "Uganda"],
+  ["9X", "rw", "Ruanda"],
+  ["9U", "bi", "Burundi"],
+  ["C8", "mz", "Mozambique"],
+  ["C9", "mz", "Mozambique"],
+  ["9I", "zm", "Zambia"],
+  ["9J", "zm", "Zambia"],
+  ["7Q", "mw", "Malawi"],
+  ["Z2", "zw", "Zimbabue"],
+  ["A2", "bw", "Botsuana"],
+  ["8O", "bw", "Botsuana"],
+  ["V5", "na", "Namibia"],
+  ["ZR", "za", "Sudáfrica"],
+  ["ZS", "za", "Sudáfrica"],
+  ["ZT", "za", "Sudáfrica"],
+  ["ZU", "za", "Sudáfrica"],
+  ["7P", "ls", "Lesoto"],
+  ["5R", "mg", "Madagascar"],
+  ["5S", "mg", "Madagascar"],
+  ["3B", "mu", "Mauricio"],
+  ["FR", "re", "Reunión"],
+  ["S7", "sc", "Seychelles"],
+  ["D6", "km", "Comoras"],
+  ["FH", "yt", "Mayotte"],
+  ["D2", "ao", "Angola"],
+  ["D3", "ao", "Angola"],
+  ["TN", "cg", "República del Congo"],
+  ["TL", "cf", "República Centroafricana"],
+  ["TJ", "cm", "Camerún"],
+  ["5N", "ng", "Nigeria"],
+  ["9G", "gh", "Ghana"],
+  ["TU", "ci", "Costa de Marfil"],
+  ["XT", "bf", "Burkina Faso"],
+  ["TZ", "ml", "Malí"],
+  ["5U", "ne", "Níger"],
+  ["TT", "td", "Chad"],
+  ["6V", "sn", "Senegal"],
+  ["6W", "sn", "Senegal"],
+  ["C5", "gm", "Gambia"],
+  ["3X", "gn", "Guinea"],
+  ["J5", "gw", "Guinea-Bissau"],
+  ["9L", "sl", "Sierra Leona"],
+  ["EL", "lr", "Liberia"],
+  ["A8", "lr", "Liberia"],
+  ["D5", "lr", "Liberia"],
+  ["6Z", "lr", "Liberia"],
+  ["TR", "ga", "Gabón"],
+  ["S9", "st", "Santo Tomé y Príncipe"],
+  ["3C", "gq", "Guinea Ecuatorial"],
+  ["D4", "cv", "Cabo Verde"],
+  ["5V", "tg", "Togo"],
+  ["TY", "bj", "Benín"],
+  ["S0", "eh", "Sahara Occidental"],
+  ["VE", "ca", "Canadá"],
+  ["VA", "ca", "Canadá"],
+  ["VF", "ca", "Canadá"],
+  ["VG", "ca", "Canadá"],
+  ["VY", "ca", "Canadá"],
+  ["CY", "ca", "Canadá"],
+  ["CZ", "ca", "Canadá"],
+  ["XE", "mx", "México"],
+  ["XF", "mx", "México"],
+  ["XG", "mx", "México"],
+  ["XH", "mx", "México"],
+  ["XI", "mx", "México"],
+  ["HP", "pa", "Panamá"],
+  ["HO", "pa", "Panamá"],
+  ["TI", "cr", "Costa Rica"],
+  ["TE", "cr", "Costa Rica"],
+  ["YN", "ni", "Nicaragua"],
+  ["HT", "ni", "Nicaragua"],
+  ["HR", "hn", "Honduras"],
+  ["HQ", "hn", "Honduras"],
+  ["YS", "sv", "El Salvador"],
+  ["HU", "sv", "El Salvador"],
+  ["TG", "gt", "Guatemala"],
+  ["TD", "gt", "Guatemala"],
+  ["V3", "bz", "Belice"],
+  ["CO", "cu", "Cuba"],
+  ["CM", "cu", "Cuba"],
+  ["CL", "cu", "Cuba"],
+  ["T4", "cu", "Cuba"],
+  ["HI", "do", "República Dominicana"],
+  ["HH", "ht", "Haití"],
+  ["6Y", "jm", "Jamaica"],
+  ["9Y", "tt", "Trinidad y Tobago"],
+  ["9Z", "tt", "Trinidad y Tobago"],
+  ["8P", "bb", "Barbados"],
+  ["V2", "ag", "Antigua y Barbuda"],
+  ["C6", "bs", "Bahamas"],
+  ["J6", "lc", "Santa Lucía"],
+  ["J8", "vc", "San Vicente y las Granadinas"],
+  ["J7", "dm", "Dominica"],
+  ["J3", "gd", "Granada"],
+  ["P4", "aw", "Aruba"],
+  ["PJ", "cw", "Curazao"],
+  ["FS", "mf", "San Martín"],
+  ["FG", "gp", "Guadalupe"],
+  ["TO", "gp", "Guadalupe"],
+  ["FM", "mq", "Martinica"],
+  ["TO", "mq", "Martinica"],
+  ["FP", "pm", "San Pedro y Miquelón"],
+  ["V4", "kn", "San Cristóbal y Nieves"],
+  ["ZF", "ky", "Islas Caimán"],
+  ["YV", "ve", "Venezuela"],
+  ["YY", "ve", "Venezuela"],
+  ["LU", "ar", "Argentina"],
+  ["LW", "ar", "Argentina"],
+  ["AY", "ar", "Argentina"],
+  ["AZ", "ar", "Argentina"],
+  ["CE", "cl", "Chile"],
+  ["OA", "pe", "Perú"],
+  ["OB", "pe", "Perú"],
+  ["OC", "pe", "Perú"],
+  ["HK", "co", "Colombia"],
+  ["HJ", "co", "Colombia"],
+  ["5K", "co", "Colombia"],
+  ["HC", "ec", "Ecuador"],
+  ["HD", "ec", "Ecuador"],
+  ["CP", "bo", "Bolivia"],
+  ["ZP", "py", "Paraguay"],
+  ["CX", "uy", "Uruguay"],
+  ["CV", "uy", "Uruguay"],
+  ["CW", "uy", "Uruguay"],
+  ["PP", "br", "Brasil"],
+  ["PQ", "br", "Brasil"],
+  ["PR", "br", "Brasil"],
+  ["PS", "br", "Brasil"],
+  ["PT", "br", "Brasil"],
+  ["PU", "br", "Brasil"],
+  ["PV", "br", "Brasil"],
+  ["PW", "br", "Brasil"],
+  ["PX", "br", "Brasil"],
+  ["PY", "br", "Brasil"],
+  ["ZV", "br", "Brasil"],
+  ["ZW", "br", "Brasil"],
+  ["ZX", "br", "Brasil"],
+  ["ZY", "br", "Brasil"],
+  ["ZZ", "br", "Brasil"],
+  ["8R", "gy", "Guyana"],
+  ["PZ", "sr", "Surinam"],
+  ["FY", "gf", "Guyana Francesa"],
+  ["VK", "au", "Australia"],
+  ["AX", "au", "Australia"],
+  ["ZL", "nz", "Nueva Zelanda"],
+  ["P2", "pg", "Papúa Nueva Guinea"],
+  ["YJ", "vu", "Vanuatu"],
+  ["FK", "nc", "Nueva Caledonia"],
+  ["H4", "sb", "Islas Salomón"],
+  ["5W", "ws", "Samoa"],
+  ["A3", "to", "Tonga"],
+  ["FO", "pf", "Polinesia Francesa"],
+  ["FW", "wf", "Wallis y Futuna"],
+  ["E6", "nu", "Niue"],
+  ["E5", "ck", "Islas Cook"],
+  ["ZK", "tk", "Tokelau"],
+  ["T3", "ki", "Kiribati"],
+  ["T2", "tv", "Tuvalu"],
+  ["C2", "nr", "Nauru"],
+  ["T8", "pw", "Palaos"],
+  ["V6", "fm", "Micronesia"],
+  ["V7", "mh", "Islas Marshall"],
+  ["AH", "gu", "Guam"],
+  ["AQ", "aq", "Antártida"],
+  ["4U", "at", "ONU"],
+  ["G", "gb", "Reino Unido"],
+  ["M", "gb", "Reino Unido"],
+  ["F", "fr", "Francia"],
+  ["I", "it", "Italia"],
+  ["R", "ru", "Rusia"],
+  ["K", "us", "Estados Unidos"],
+  ["W", "us", "Estados Unidos"],
+  ["N", "us", "Estados Unidos"],
+  ["A", "us", "Estados Unidos"]
+];
+DXCC.sort((a, b) => b[0].length - a[0].length);
+
+function paisDe(call) {
+  const base = call.split("-")[0].toUpperCase();
+  for (const [pref, iso, nombre] of DXCC) {
+    if (base.startsWith(pref)) return { iso, nombre };
+  }
+  return null;
+}
+
+const NIVELES = [
+  [12, "DIAMOND"], [9, "MASTER"], [6, "PLATINUM"],
+  [3, "ESMERALDA"], [1, "VIP"]
+];
+function nivelDe(t) {
+  for (const [th, n] of NIVELES) if (t >= th) return n;
+  return "VIP";
+}
+
+let DATA = [];
+let ESTADO = { q: "", pais: "" };
+
+function flagSrc(iso){
+  if (iso === "ic") return "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Canary_Islands.svg?width=64";
+  return "https://flagcdn.com/24x18/" + iso + ".png";
+}
+
+function render() {
+  const tb = document.getElementById('cuerpo-club');
+  const cont = document.getElementById('contador-filtro');
+  const q = ESTADO.q.toLowerCase().trim();
+  const p = ESTADO.pais;
+
+  const filtrados = DATA.filter(m => {
+    const pMatch = (p === "" || m._iso === p);
+    let qMatch = true;
+    if (q) {
+      qMatch = m.indicativo.toLowerCase().includes(q) ||
+               (m._pais && m._pais.toLowerCase().includes(q));
+    }
+    return pMatch && qMatch;
+  });
+
+  if (!filtrados.length) {
+    tb.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:24px;">
+      ${DATA.length ? ' Ningún miembro coincide con tu filtro' : 'Aún sin miembros — ¡sé el primero en confirmar! 🌟'}
+    </td></tr>`;
+  } else {
+    tb.innerHTML = filtrados.map(m => {
+      const nivel = m.nivel || nivelDe(m.total || 1);
+      const flag = m._iso
+        ? `<img class="bandera" src="${flagSrc(m._iso)}"
+                alt="${m._pais}" title="${m._pais}"
+                onerror="this.style.visibility='hidden'">`
+        : '';
+      const paisTag = m._pais
+        ? `<span style="color:#94a3b8;font-size:0.8em;margin-left:4px;">${m._pais}</span>`
+        : '<span class="sin-pais">(DX)</span>';
+      return `<tr>
+        <td class="num-oro">#${String(m.num).padStart(3,'0')}</td>
+        <td>
+          <div class="call-cell">
+            ${flag}
+            <div><strong>${m.indicativo}</strong>${paisTag}</div>
+          </div>
+        </td>
+        <td><span class="nivel nivel-${nivel}">${nivel}</span></td>
+        <td>${m.ingreso || ''}</td>
+        <td>${m.total || 1}/12</td>
+      </tr>`;
+    }).join('');
+  }
+
+  cont.innerHTML = `Mostrando <strong>${filtrados.length}</strong> de <strong>${DATA.length}</strong>`;
+}
+
+function poblarSelector() {
+  const sel = document.getElementById('selector-pais');
+  const contadores = {};
+  DATA.forEach(m => {
+    if (m._iso) {
+      contadores[m._iso] = contadores[m._iso] || { iso: m._iso, nombre: m._pais, n: 0 };
+      contadores[m._iso].n += 1;
+    }
+  });
+  const lista = Object.values(contadores).sort((a, b) => b.n - a.n);
+  sel.innerHTML = '<option value="">Todos los países (' + DATA.length + ')</option>' +
+    lista.map(c => `<option value="${c.iso}">${c.nombre} (${c.n})</option>`).join('');
+}
+
+fetch('club_index.json?v=' + Date.now())
+  .then(r => r.ok ? r.json() : [])
+  .then(d => {
+    DATA = d.map(m => {
+      const p = paisDe(m.indicativo);
+      m._iso   = p ? p.iso   : null;
+      m._pais  = p ? p.nombre : null;
+      return m;
+    });
+    DATA.sort((a, b) => a.num - b.num);
+
+    const porNivel = {};
+    DATA.forEach(m => {
+      const n = m.nivel || nivelDe(m.total || 1);
+      porNivel[n] = (porNivel[n] || 0) + 1;
+    });
+    const stats = NIVELES.map(([, n]) =>
+      `${n}: <strong>${porNivel[n] || 0}</strong>`).join(' · ');
+    document.getElementById('stats-club').innerHTML =
+      ` <strong>${DATA.length}</strong> miembros · ${stats}`;
+
+    poblarSelector();
+    render();
+
+    document.getElementById('buscador').addEventListener('input', e => {
+      ESTADO.q = e.target.value;
+      render();
+    });
+    document.getElementById('selector-pais').addEventListener('change', e => {
+      ESTADO.pais = e.target.value;
+      render();
+    });
+  })
+  .catch(e => {
+    console.error('Error cargando club_index.json:', e);
+    document.getElementById('cuerpo-club').innerHTML =
+      '<tr><td colspan="5">⚠️ No se pudo cargar la lista. Recarga la página.</td></tr>';
+  });
+</script>
+</body>
+</html>

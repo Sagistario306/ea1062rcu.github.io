@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis tarjetas · EA1062RCU</title>
+  <link rel="stylesheet" href="style-v10.css">
+  <style>
+    .contenedor-qsl {
+      max-width: 920px;
+      margin: 28px auto 48px auto;
+      padding: 0 18px;
+      color: #f1f5f9;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .encabezado-qsl {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .encabezado-qsl h1 {
+      margin: 0 0 8px 0;
+      font-size: 2rem;
+      color: #f8fafc;
+    }
+    .caja-qsl {
+      background: #0f172a;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+    .form-busqueda {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+    .form-busqueda input {
+      width: 240px;
+      max-width: 100%;
+      padding: 13px 18px;
+      border-radius: 50px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: #020617;
+      color: #f8fafc;
+      font-size: 1rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      text-align: center;
+      outline: none;
+    }
+    .form-busqueda input:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+    }
+    .boton-qsl {
+      padding: 13px 28px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .boton-qsl:hover {
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+    }
+    .boton-descargar {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 13px 32px;
+      background: linear-gradient(135deg, #22c55e, #15803d);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+    .boton-descargar:hover {
+      filter: brightness(1.08);
+    }
+    .nota-qsl {
+      color: #94a3b8;
+      font-size: 0.92rem;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .error-qsl {
+      color: #fca5a5;
+      background: rgba(127, 29, 29, 0.3);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .grupo-titulo {
+      margin: 26px 0 14px 0;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .tarjeta-item {
+      text-align: center;
+    }
+    .tarjeta-item img {
+      max-width: 100%;
+      border-radius: 12px;
+      border: 2px solid rgba(255, 255, 255, 0.14);
+      background: #020617;
+    }
+    .badges-fila {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .badge-mes, .badge-ev, .badge-cod {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .badge-mes {
+      background: rgba(59, 130, 246, 0.2);
+      color: #93c5fd;
+      border: 1px solid rgba(59, 130, 246, 0.4);
+    }
+    .badge-ev {
+      background: rgba(245, 158, 11, 0.2);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+    }
+    .badge-cod {
+      background: rgba(16, 185, 129, 0.18);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.38);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .qrz-banner {
+      margin-top: 24px;
+      border: 2px solid #fbbf24;
+      border-radius: 14px;
+      padding: 20px;
+      background: rgba(30, 41, 59, 0.92);
+      text-align: center;
+    }
+    .qrz-banner h3 {
+      color: #fbbf24;
+      margin: 0 0 8px 0;
+    }
+    .btn-qrz {
+      display: inline-block;
+      margin-top: 12px;
+      background: linear-gradient(135deg, #f59e0b, #fbbf24);
+      color: #0f172a;
+      padding: 13px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.96rem;
+    }
+    .nav-links {
+      text-align: center;
+      margin-top: 18px;
+      color: #64748b;
+    }
+    .nav-links a {
+      color: #60a5fa;
+      text-decoration: none;
+      margin: 0 6px;
+      font-weight: 600;
+    }
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+<body>
+  <main class="contenedor-qsl">
+    <header class="encabezado-qsl">
+      <h1>📇 Mis tarjetas eQSL</h1>
+      <p class="nota-qsl">Ingresa tu indicativo y descarga tus tarjetas disponibles en la vitrina de 2 meses (mes actual y mes anterior). Un solo clic por tarjeta.</p>
+    </header>
+
+    <section class="caja-qsl">
+      <div class="form-busqueda">
+        <input type="text" id="input-call" placeholder="TU_CALL (ej: M7JVH)" autocomplete="off" aria-label="Tu indicativo">
+        <button class="boton-qsl" type="button" onclick="buscarMisTarjetas()">🔍 BUSCAR MIS TARJETAS</button>
+      </div>
+    </section>
+
+    <div id="resultado"></div>
+
+    <p class="nota-qsl">Gracias por tu señal · Confirma recepción en el perfil QRZ de EA1062RCU · 73s</p>
+    <p class="nav-links">
+      <a href="index.html">← Inicio</a> ·
+      <a href="eqsl.html">📫 Búsqueda con código</a> ·
+      <a href="estadisticas.html">📊 Estadísticas</a> ·
+      <a href="club.html">🏆 DX Honor Roll</a>
+    </p>
+  </main>
+
+  <script>
+    const URL_WRITEBACK = 'https://script.google.com/macros/s/AKfycbxHfWASG7dyAgSxVy2AIV4rAGPJ7i27xvPzf14hD19BUXHSNtsV0VHhcPnnRTEk061M/exec';
+    let indice = [];
+    let estadoCarga = 'cargando';
+
+    function esc(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function extDeArchivo(arch) {
+      const m = String(arch || '').toLowerCase().match(/\.(webp|png|jpg|jpeg)$/);
+      return m ? m[1] : 'webp';
+    }
+
+    function etiquetaMes(ym) {
+      const m = String(ym || '').match(/^(\d{4})-(\d{2})/);
+      if (!m) return ym || '';
+      const nombres = ['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
+      const idx = parseInt(m[2], 10) - 1;
+      return (nombres[idx] || m[2]) + '-' + m[1];
+    }
+
+    const promesaIndice = fetch('qsl_index.json?v=' + Date.now())
+      .then(r => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(d => {
+        indice = Array.isArray(d) ? d : Object.values(d || {});
+        estadoCarga = 'ok';
+      })
+      .catch(() => {
+        estadoCarga = 'error';
+      });
+
+    function avisarWriteback(base, code) {
+      try {
+        fetch(URL_WRITEBACK, {
+          method: 'POST',
+          mode: 'no-cors',
+          body: JSON.stringify({ call: base, code: code })
+        }).catch(() => {});
+      } catch (e) {}
+    }
+
+    function renderTarjeta(e, base, esEvento) {
+      const callEsc = esc(e.indicativo || base);
+      const paisEsc = esc(e.pais || '');
+      const fechaEsc = esc(e.fecha || '');
+      const codEsc = esc(e.codigo || '');
+      const archRaw = String(e.archivo || '');
+      const archEsc = esc(archRaw);
+      const mes = e.mes || String(e.fecha || '').slice(0, 7);
+      const ext = extDeArchivo(archRaw);
+      const dlName = esc(`eQSL_${e.indicativo || base}_${mes || 'tarjeta'}${esEvento ? '_EV' : ''}.${ext}`);
+
+      return `
+        <div class="caja-qsl tarjeta-item">
+          <div class="badges-fila">
+            ${mes ? `<span class="badge-mes">📅 ${esc(etiquetaMes(mes))}</span>` : ''}
+            ${esEvento ? `<span class="badge-ev">🎁 EVENTO ESPECIAL</span>` : ''}
+            ${codEsc ? `<span class="badge-cod">🔑 ${codEsc}</span>` : ''}
+          </div>
+          <img src="${archEsc}" alt="eQSL ${callEsc}" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <p class="error-qsl" style="display:none;">⚠️ Imagen temporalmente no disponible (${archEsc}). Reintenta en unos minutos.</p>
+          <p style="margin-top:12px; color:#f1f5f9;">
+            🎉 ¡Felicitaciones <strong>${callEsc}</strong>!${paisEsc ? ` (${paisEsc})` : ''}<br>
+            📅 ${esEvento ? 'Evento' : 'Recepción'}: ${fechaEsc} UTC
+          </p>
+          <a class="boton-descargar" href="${archEsc}" download="${dlName}"
+             onclick="avisarWriteback('${esc(base)}','${codEsc}')">⬇️ DESCARGAR MI eQSL</a>
+        </div>`;
+    }
+
+    function buscarMisTarjetas() {
+      const raw = document.getElementById('input-call').value.trim().toUpperCase();
+      const out = document.getElementById('resultado');
+      if (!raw) {
+        out.innerHTML = '<p class="error-qsl">⚠️ Escribe tu indicativo.</p>';
+        return;
+      }
+      const base = raw.split('-')[0].split('/')[0].replace(/[^A-Z0-9]/g, '');
+      if (!base) {
+        out.innerHTML = '<p class="error-qsl">⚠️ Indicativo inválido.</p>';
+        return;
+      }
+      if (estadoCarga === 'cargando') {
+        out.innerHTML = '<p class="nota-qsl">⏳ Cargando vitrina de tarjetas…</p>';
+        promesaIndice.then(() => buscarMisTarjetas());
+        return;
+      }
+      if (estadoCarga === 'error' && !indice.length) {
+        out.innerHTML = '<p class="error-qsl">⚠️ No se pudo cargar el índice web en este momento. Recarga la página e intenta de nuevo.</p>';
+        return;
+      }
+
+      const mias = indice
+        .filter(e => String(e.indicativo || '').split('-')[0].toUpperCase() === base)
+        .sort((a, b) => String(b.fecha || '').localeCompare(String(a.fecha || '')));
+
+      if (!mias.length) {
+        out.innerHTML = `<p class="error-qsl">❌ Sin tarjetas en la vitrina de 2 meses para <b>${esc(base)}</b>.<br>Si fuiste detectado recientemente, espera ~3 minutos y vuelve a consultar. 73</p>`;
+        return;
+      }
+
+      const mensuales = mias.filter(e => !String(e.archivo || '').includes('_EV.'));
+      const eventos = mias.filter(e => String(e.archivo || '').includes('_EV.'));
+
+      let html = `<p class="nota-qsl" style="font-size:1.05rem; color:#e2e8f0;">🎉 <b>${mias.length}</b> tarjeta(s) disponibles para <b>${esc(base)}</b>:</p>`;
+
+      if (mensuales.length) {
+        html += '<h3 class="grupo-titulo" style="color:#60a5fa;">📅 Tarjetas Mensuales</h3>';
+        html += mensuales.map(e => renderTarjeta(e, base, false)).join('');
+      }
+      if (eventos.length) {
+        html += '<h3 class="grupo-titulo" style="color:#fbbf24;">🎁 Eventos Especiales</h3>';
+        html += eventos.map(e => renderTarjeta(e, base, true)).join('');
+      }
+
+      const ultima = mias[0];
+      html += `
+        <div class="qrz-banner">
+          <h3>🏆 TU DIPLOMA NUMERADO TE ESPERA</h3>
+          <p style="margin:0 0 8px 0; color:#e2e8f0;">Confirma cada QSO recibido en <a href="https://logbook.qrz.com" target="_blank" style="color:#60a5fa;">QRZ.com</a> (2 minutos) y entra al DX Honor Roll.</p>
+          <p style="color:#94a3b8; font-size:0.92rem; margin:0;">Anota en tu logbook QRZ:<br>
+            <strong style="color:#f8fafc;">EA1062RCU · ${esc(ultima.fecha || '')} UTC · 2M · PKT</strong>
+          </p>
+          <a class="btn-qrz" href="https://logbook.qrz.com" target="_blank">✅ CONFIRMAR EN QRZ.COM</a>
+          <p style="color:#94a3b8; font-size:0.8rem; margin:10px 0 0 0;">La estrella de confirmado te otorga ingreso al club y diploma numerado oficial.</p>
+        </div>`;
+
+      out.innerHTML = html;
+    }
+
+    document.getElementById('input-call').addEventListener('keydown', e => {
+      if (e.key === 'Enter') buscarMisTarjetas();
+    });
+
+    (function () {
+      const p = new URLSearchParams(location.search);
+      const call = p.get('call');
+      if (call) {
+        document.getElementById('input-call').value = call.toUpperCase();
+        promesaIndice.then(() => buscarMisTarjetas());
+      }
+    })();
+  </script>
+</body>
+</html>

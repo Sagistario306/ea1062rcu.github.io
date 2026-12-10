@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eQSL - EA1062RCU</title>
+  <link rel="stylesheet" href="style-v10.css">
+  <style>
+    .form-qsl { text-align: center; padding: 10px 24px 24px 24px; }
+    .form-qsl input {
+      padding: 12px 18px; margin: 6px; border-radius: 50px;
+      border: 1px solid rgba(255,255,255,0.2); background: #0f172a;
+      color: #f1f5f9; font-size: 1rem; text-transform: uppercase; outline: none;
+    }
+    .form-qsl input:focus { border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,0.3); }
+    #input-call { width: 210px; }
+    #input-call2 { width: 210px; }
+    #input-code { width: 150px; letter-spacing: 3px; }
+    .boton-qsl {
+      padding: 12px 30px; border: none; border-radius: 50px; cursor: pointer;
+      background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+      color: white; font-weight: bold; font-size: 1rem;
+    }
+    .boton-verde { background: linear-gradient(135deg, #22c55e, #15803d); }
+    .resultado { text-align: center; padding: 0 24px 24px 24px; }
+    .resultado img { max-width: 100%; border-radius: 12px; border: 2px solid rgba(255,255,255,0.15); }
+    .boton-descargar {
+      display: inline-block; margin-top: 16px; padding: 14px 34px;
+      background: linear-gradient(135deg, #22c55e, #15803d);
+      color: white; text-decoration: none; border-radius: 50px; font-weight: bold;
+    }
+    .error-qsl { color: #f87171; padding: 16px; line-height: 1.5; }
+    .ok-qsl { color: #4ade80; padding: 16px; line-height: 1.55; }
+    .nota-qsl { color: #94a3b8; font-size: .85rem; margin-top: 14px; }
+    .link-bot { color: #4fc3f7; text-decoration: none; font-weight: bold; }
+  </style>
+<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+<body>
+<main class="contenedor-premios">
+  <header class="encabezado-seccion">
+    <h1>📮 Descarga tu eQSL</h1>
+    <p>Introduce tu indicativo y el código recibido (vitrina de 2 meses: mes actual y mes anterior).</p>
+  </header>
+
+  <section class="tarjeta-premio tarjeta-visible">
+    <div class="form-qsl">
+      <input id="input-call" placeholder="TU INDICATIVO" autocomplete="off" aria-label="Tu indicativo">
+      <input id="input-code" placeholder="CÓDIGO" maxlength="6" autocomplete="off" aria-label="Código">
+      <br>
+      <button class="boton-qsl" type="button" onclick="buscarQSL()">🔍 BUSCAR MI eQSL</button>
+      <p class="nota-qsl">
+        ¿Sin código? Usa <a class="link-bot" href="mistarjetas.html">📇 Mis tarjetas</a>, «¿Fui detectado?» más abajo o revisa eQSL.cc.<br>
+        🤖 ¿Sin cuenta eQSL? Pide tu código al bot: <a class="link-bot" href="https://t.me/ea1062rcu_eqsl_bot" target="_blank">t.me/ea1062rcu_eqsl_bot</a>
+      </p>
+    </div>
+    <div id="resultado" class="resultado"></div>
+  </section>
+
+  <section class="tarjeta-premio tarjeta-visible" style="margin-top:20px;">
+    <header class="encabezado-seccion">
+      <h1>🔎 ¿Fui detectado?</h1>
+      <p>¿No tienes código? Consulta aquí si el bot te escuchó en la vitrina de 2 meses (mes actual o anterior).</p>
+    </header>
+    <div class="form-qsl">
+      <input id="input-call2" placeholder="TU INDICATIVO" autocomplete="off" aria-label="Indicativo para consultar detección"
+             onkeydown="if(event.key==='Enter')fuiDetectado()">
+      <br>
+      <button class="boton-qsl boton-verde" type="button" onclick="fuiDetectado()">🔎 CONSULTAR DETECCIÓN</button>
+    </div>
+    <div id="resultado2" class="resultado"></div>
+  </section>
+
+  <p style="text-align:center;">
+    <a href="index.html" style="color:#3b82f6;">← Inicio</a> ·
+    <a href="mistarjetas.html" style="color:#3b82f6;">📇 Mis tarjetas</a> ·
+    <a href="estadisticas.html" style="color:#3b82f6;">📊 Estadísticas</a>
+  </p>
+
+  <section style="max-width:700px;margin:30px auto;padding:20px;border:1px solid #333;border-radius:10px;background:#111;color:#eee;font-family:sans-serif">
+    <h2 style="color:#4fc3f7">✅ Cómo confirmar tu eQSL (2 minutos)</h2>
+    <ol>
+      <li>Entra en <a href="https://www.qrz.com" style="color:#4fc3f7">QRZ.com</a> e inicia sesión.</li>
+      <li>Ve a <b>Logbook → Add QSO</b>.</li>
+      <li>Escribe: callsign <b>EA1062RCU</b>, fecha del reporte, banda <b>2M</b>, modo <b>PKT</b>.</li>
+      <li>Guarda. ¡Listo! Tu próxima tarjeta queda garantizada. 73</li>
+    </ol>
+    <p style="color:#aaa">Reciprocidad: si recibes, confirmas. 🤝</p>
+    <div style="margin:14px auto;max-width:640px;padding:12px 16px;border:1px solid #f59e0b;border-radius:10px;background:#1c1917;color:#fbbf24;font-size:14px;line-height:1.5">
+      📡 <b>SWL RPT (heard, not worked)</b>: EA1062RCU es una estación SWL — te escuchamos por APRS, no hubo QSO bilateral.
+      Confirma tu código en QRZ.com y entras al DX Honor Roll; si prefieres no recibir reportes, responde y te excluiremos. 73
+    </div>
+  </section>
+</main>
+
+<script>
+let indice = [];
+let estadoIndice = 'cargando';
+const URL_WRITEBACK = 'https://script.google.com/macros/s/AKfycbwtzP621aR9qNzC7x59njJ5ej_c3JVJQJ4oyEU7CaaWFGYvAIcTn5NkfEGFmNlBGxkS/exec';
+
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function extDeArchivo(arch) {
+  const m = String(arch || '').toLowerCase().match(/\.(webp|png|jpg|jpeg)$/);
+  return m ? m[1] : 'webp';
+}
+
+const promesaIndice = fetch('qsl_index.json?v=' + Date.now())
+  .then(r => {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  })
+  .then(d => {
+    indice = Array.isArray(d) ? d : [];
+    estadoIndice = 'ok';
+  })
+  .catch(() => {
+    estadoIndice = 'error';
+  });
+
+(function () {
+  const p = new URLSearchParams(location.search);
+  const call = p.get("call"), code = p.get("code");
+  if (call) {
+    const inCall = document.getElementById('input-call');
+    if (inCall) inCall.value = call.toUpperCase();
+  }
+  if (code) {
+    const inCode = document.getElementById('input-code');
+    if (inCode) inCode.value = code.toUpperCase();
+  }
+  if (call && code) {
+    promesaIndice.then(() => buscarQSL());
+  }
+})();
+
+document.getElementById('input-call').addEventListener('keydown', e => { if (e.key === 'Enter') buscarQSL(); });
+document.getElementById('input-code').addEventListener('keydown', e => { if (e.key === 'Enter') buscarQSL(); });
+
+function buscarQSL() {
+  const call = document.getElementById('input-call').value.trim().toUpperCase();
+  const code = document.getElementById('input-code').value.trim().toUpperCase();
+  const out = document.getElementById('resultado');
+  if (!call || code.length < 6) {
+    out.innerHTML = '<p class="error-qsl">⚠️ Escribe tu indicativo y el código de 6 caracteres.</p>';
+    return;
+  }
+  if (estadoIndice === 'cargando') {
+    out.innerHTML = '<p class="nota-qsl">⏳ Cargando índice…</p>';
+    promesaIndice.then(() => buscarQSL());
+    return;
+  }
+  if (estadoIndice === 'error' && !indice.length) {
+    out.innerHTML = '<p class="error-qsl">⚠️ No se pudo cargar el índice web. Recarga la página e intenta nuevamente.</p>';
+    return;
+  }
+  const base = call.split('-')[0].split('/')[0].replace(/[^A-Z0-9]/g, '');
+  const q = indice.find(e =>
+    String(e.codigo || '').toUpperCase() === code &&
+    String(e.indicativo || '').split('-')[0].toUpperCase() === base
+  );
+  if (!q) {
+    out.innerHTML = '<p class="error-qsl">⚠️ No encontramos esa tarjeta.<br>• Verifica que el código corresponda a tu tarjeta en la vitrina de 2 meses (mes actual o anterior).<br>• Si se emitió hace pocos segundos, espera ~3 min y vuelve a buscar.<br>• Si persiste, escribe al bot: /codigo TU_CALL o revisa <a class="link-bot" href="mistarjetas.html?call=' + esc(base) + '">Mis tarjetas</a>.</p>';
+    return;
+  }
+  const indEsc = esc(q.indicativo);
+  const paisEsc = esc(q.pais || '');
+  const fechaEsc = esc(q.fecha || '');
+  const archEsc = esc(q.archivo || '');
+  const ext = extDeArchivo(q.archivo);
+  const dlName = esc(`eQSL_${q.indicativo}.${ext}`);
+
+  out.innerHTML = `
+    <img src="${archEsc}" alt="eQSL ${indEsc}"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+    <p class="error-qsl" style="display:none;">⚠️ Imagen temporalmente no disponible.</p>
+    <p style="margin-top:12px; color:#f1f5f9;">
+      🎉 ¡Felicitaciones <strong>${indEsc}</strong>!${paisEsc ? ` (${paisEsc})` : ''}<br>
+      📅 Recepción: ${fechaEsc} UTC
+    </p>
+    <a class="boton-descargar" href="${archEsc}" download="${dlName}"
+       onclick="mostrarCTA('${esc(base)}','${esc(code)}')">⬇️ DESCARGAR MI eQSL</a>
+    <div id="cta-box" style="display:none; margin:20px auto 0; max-width:560px;
+         padding:20px 24px; border:2px solid #fbbf24; border-radius:14px;
+         background:rgba(251,191,36,0.08); color:#f1f5f9; text-align:center;">
+      <p style="font-size:1.08rem; margin:0 0 8px 0;">🏆 <b>TU DIPLOMA NUMERADO TE ESPERA</b></p>
+      <p style="margin:0 0 12px 0; color:#fde68a;">
+        Confirma este QSO en QRZ.com (2 minutos) y reclama tu número del DX HONOR ROLL.</p>
+      <p style="margin:0 0 14px 0; font-size:.92rem; color:#94a3b8;">
+        Anota en tu logbook QRZ:<br>
+        <b style="color:#f1f5f9;">EA1062RCU</b> ·
+        📅 <b style="color:#f1f5f9;">${fechaEsc}</b> UTC ·
+        <b style="color:#f1f5f9;">2M</b> · <b style="color:#f1f5f9;">PKT</b>
+      </p>
+      <a href="https://logbook.qrz.com" target="_blank"
+         style="display:inline-block; padding:13px 32px;
+         background:linear-gradient(135deg,#fbbf24,#d97706); color:#0f172a;
+         font-weight:bold; text-decoration:none; border-radius:50px;">
+         ✅ CONFIRMAR EN QRZ.COM</a>
+      <p style="margin:12px 0 0 0; font-size:.8rem; color:#94a3b8;">
+        La estrella de confirmado te otorga ingreso al club y diploma numerado oficial.</p>
+    </div>
+    <p class="nota-qsl">Gracias por tu señal · Confirma recepción en el perfil QRZ de EA1062RCU · 73s</p>`;
+}
+
+function mostrarCTA(base, code) {
+  try {
+    fetch(URL_WRITEBACK, {method:'POST', mode:'no-cors',
+      body: JSON.stringify({call: base, code: code})}).catch(()=>{});
+  } catch(e) {}
+  setTimeout(function () {
+    const box = document.getElementById('cta-box');
+    if (box) {
+      box.style.display = 'block';
+      box.scrollIntoView({behavior: 'smooth', block: 'center'});
+    }
+  }, 400);
+}
+
+function fuiDetectado() {
+  const call = document.getElementById('input-call2').value.trim().toUpperCase();
+  const out = document.getElementById('resultado2');
+  if (!call) {
+    out.innerHTML = '<p class="error-qsl">⚠️ Escribe tu indicativo.</p>';
+    return;
+  }
+  if (estadoIndice === 'cargando') {
+    out.innerHTML = '<p class="nota-qsl">⏳ Consultando vitrina…</p>';
+    promesaIndice.then(() => fuiDetectado());
+    return;
+  }
+  const base = call.split('-')[0].split('/')[0].replace(/[^A-Z0-9]/g, '');
+  const hits = indice.filter(e => String(e.indicativo || '').split('-')[0].toUpperCase() === base);
+  if (!hits.length) {
+    out.innerHTML = '<p class="error-qsl">❌ Sin detecciones en la vitrina de 2 meses para <b>' + esc(base) +
+      '</b>.<br>El bot escucha 144.390 MHz PKT/APRS 24/7. ¡Sigue en el aire! 73</p>';
+    return;
+  }
+  const filas = hits
+    .sort((a, b) => String(b.fecha || '').localeCompare(String(a.fecha || '')))
+    .map(q => '📅 ' + esc(q.fecha) + ' UTC' + (q.pais ? ' · ' + esc(q.pais) : ''))
+    .join('<br>');
+  out.innerHTML = `
+    <p class="ok-qsl" style="font-size:1.02rem;">
+      ✅ <strong>${esc(base)}</strong>: el bot tiene <b>${hits.length}</b> tarjeta(s) en la vitrina.<br><br>
+      ${filas}<br><br>
+      📇 Descarga directa sin código en <a class="link-bot" href="mistarjetas.html?call=${esc(base)}">Mis tarjetas</a>, o pide tu código al bot
+      <a class="link-bot" href="https://t.me/ea1062rcu_eqsl_bot" target="_blank">t.me/ea1062rcu_eqsl_bot</a>
+      (<code>/codigo ${esc(base)}</code>).
+    </p>`;
+}
+</script>
+</body>
+</html>
