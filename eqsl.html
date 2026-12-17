@@ -172,6 +172,7 @@ function buscarQSL() {
   const indEsc = esc(q.indicativo);
   const paisEsc = esc(q.pais || '');
   const fechaEsc = esc(q.fecha || '');
+  const mesStr = String(q.mes || String(q.fecha || '').slice(0, 7)).slice(0, 7);
   const archEsc = esc(q.archivo || '');
   const ext = extDeArchivo(q.archivo);
   const dlName = esc(`eQSL_${q.indicativo}.${ext}`);
@@ -185,7 +186,7 @@ function buscarQSL() {
       📅 Recepción: ${fechaEsc} UTC
     </p>
     <a class="boton-descargar" href="${archEsc}" download="${dlName}"
-       onclick="mostrarCTA('${esc(base)}','${esc(code)}')">⬇️ DESCARGAR MI eQSL</a>
+       onclick="mostrarCTA('${esc(base)}','${esc(code)}','${esc(mesStr)}')">⬇️ DESCARGAR MI eQSL</a>
     <div id="cta-box" style="display:none; margin:20px auto 0; max-width:560px;
          padding:20px 24px; border:2px solid #fbbf24; border-radius:14px;
          background:rgba(251,191,36,0.08); color:#f1f5f9; text-align:center;">
@@ -209,11 +210,32 @@ function buscarQSL() {
     <p class="nota-qsl">Gracias por tu señal · Confirma recepción en el perfil QRZ de EA1062RCU · 73s</p>`;
 }
 
-function mostrarCTA(base, code) {
+function mostrarCTA(base, code, mes) {
+  const payload = JSON.stringify({ call: base, code: code, mes: mes || '' });
+  let enviado = false;
   try {
-    fetch(URL_WRITEBACK, {method:'POST', mode:'no-cors',
-      body: JSON.stringify({call: base, code: code})}).catch(()=>{});
-  } catch(e) {}
+    if (window.fetch) {
+      fetch(URL_WRITEBACK, {
+        method: 'POST',
+        mode: 'no-cors',
+        keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: payload
+      }).catch(() => {
+        if (navigator.sendBeacon) {
+          try {
+            navigator.sendBeacon(URL_WRITEBACK, new Blob([payload], { type: 'text/plain;charset=utf-8' }));
+          } catch (e2) {}
+        }
+      });
+      enviado = true;
+    }
+  } catch (e) {}
+  if (!enviado && navigator.sendBeacon) {
+    try {
+      navigator.sendBeacon(URL_WRITEBACK, new Blob([payload], { type: 'text/plain;charset=utf-8' }));
+    } catch (e2) {}
+  }
   setTimeout(function () {
     const box = document.getElementById('cta-box');
     if (box) {

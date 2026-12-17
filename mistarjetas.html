@@ -211,7 +211,7 @@
   </main>
 
   <script>
-    const URL_WRITEBACK = 'https://script.google.com/macros/s/AKfycbxHfWASG7dyAgSxVy2AIV4rAGPJ7i27xvPzf14hD19BUXHSNtsV0VHhcPnnRTEk061M/exec';
+    const URL_WRITEBACK = 'https://script.google.com/macros/s/AKfycbwtzP621aR9qNzC7x59njJ5ej_c3JVJQJ4oyEU7CaaWFGYvAIcTn5NkfEGFmNlBGxkS/exec';
     let indice = [];
     let estadoCarga = 'cargando';
 
@@ -250,14 +250,32 @@
         estadoCarga = 'error';
       });
 
-    function avisarWriteback(base, code) {
+    function avisarWriteback(base, code, mes) {
+      const payload = JSON.stringify({ call: base, code: code, mes: mes || '' });
+      let enviado = false;
       try {
-        fetch(URL_WRITEBACK, {
-          method: 'POST',
-          mode: 'no-cors',
-          body: JSON.stringify({ call: base, code: code })
-        }).catch(() => {});
+        if (window.fetch) {
+          fetch(URL_WRITEBACK, {
+            method: 'POST',
+            mode: 'no-cors',
+            keepalive: true,
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: payload
+          }).catch(() => {
+            if (navigator.sendBeacon) {
+              try {
+                navigator.sendBeacon(URL_WRITEBACK, new Blob([payload], { type: 'text/plain;charset=utf-8' }));
+              } catch (e2) {}
+            }
+          });
+          enviado = true;
+        }
       } catch (e) {}
+      if (!enviado && navigator.sendBeacon) {
+        try {
+          navigator.sendBeacon(URL_WRITEBACK, new Blob([payload], { type: 'text/plain;charset=utf-8' }));
+        } catch (e2) {}
+      }
     }
 
     function renderTarjeta(e, base, esEvento) {
@@ -267,7 +285,7 @@
       const codEsc = esc(e.codigo || '');
       const archRaw = String(e.archivo || '');
       const archEsc = esc(archRaw);
-      const mes = e.mes || String(e.fecha || '').slice(0, 7);
+      const mes = String(e.mes || String(e.fecha || '').slice(0, 7)).slice(0, 7);
       const ext = extDeArchivo(archRaw);
       const dlName = esc(`eQSL_${e.indicativo || base}_${mes || 'tarjeta'}${esEvento ? '_EV' : ''}.${ext}`);
 
@@ -286,7 +304,7 @@
             📅 ${esEvento ? 'Evento' : 'Recepción'}: ${fechaEsc} UTC
           </p>
           <a class="boton-descargar" href="${archEsc}" download="${dlName}"
-             onclick="avisarWriteback('${esc(base)}','${codEsc}')">⬇️ DESCARGAR MI eQSL</a>
+             onclick="avisarWriteback('${esc(base)}','${codEsc}','${esc(mes)}')">⬇️ DESCARGAR MI eQSL</a>
         </div>`;
     }
 
