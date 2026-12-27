@@ -102,7 +102,7 @@
   "indicativo": "HC1FQ",
   "nivel": "ESMERALDA",
   "ingreso": "202608",
-  "total": 4
+  "total": 5
  },
  {
   "num": 16,
@@ -165,7 +165,7 @@
   "indicativo": "LU4FGS",
   "nivel": "ESMERALDA",
   "ingreso": "202608",
-  "total": 4
+  "total": 5
  },
  {
   "num": 25,
@@ -830,7 +830,7 @@
   "indicativo": "EA3JBB",
   "nivel": "ESMERALDA",
   "ingreso": "2026-09",
-  "total": 3
+  "total": 4
  },
  {
   "num": 120,
@@ -1171,6 +1171,34 @@
  {
   "num": 168,
   "indicativo": "M7JVH",
+  "nivel": "VIP",
+  "ingreso": "2026-12",
+  "total": 1
+ },
+ {
+  "num": 169,
+  "indicativo": "DN9ZZ",
+  "nivel": "VIP",
+  "ingreso": "2026-12",
+  "total": 1
+ },
+ {
+  "num": 170,
+  "indicativo": "EA7LKN",
+  "nivel": "VIP",
+  "ingreso": "2026-12",
+  "total": 2
+ },
+ {
+  "num": 171,
+  "indicativo": "PY4MAB",
+  "nivel": "VIP",
+  "ingreso": "2026-12",
+  "total": 1
+ },
+ {
+  "num": 172,
+  "indicativo": "ZS6IIX",
   "nivel": "VIP",
   "ingreso": "2026-12",
   "total": 1
